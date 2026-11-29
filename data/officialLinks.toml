@@ -197,28 +197,37 @@ badgeClass = "new"
 url = "/pm-mudra-yojana/"
 svgicon = "/icons/loan.svg"
 
-
-
-
-
-
+[[items]]
+title = "ABHA Health Card"
+description = "आयुष्मान भारत हेल्थ अकाउंट और ABHA कार्ड"
+badge = "Health"
+badgeClass = "new"
+url = "/abha-health-id-card/"
+svgicon = "/icons/health.svg"
 
 [[items]]
 title = "Ration Card"
 description = "खाद्य सुरक्षा पर्ची व सूची"
 badge = "NFSA"
 badgeClass = ""
-url = "https://nfsa.gov.in/portal/ration_card_state_portals_aa"
+url = "/ration-card/"
 svgicon = "/icons/ration.svg"
-
 
 [[items]]
 title = "E-Shram Card"
 description = "असंगठित श्रमिक कार्ड"
 badge = "श्रम"
 badgeClass = ""
-url = "https://eshram.gov.in/"
+url = "/eshram-card/"
 svgicon = "/icons/eshram.svg"
+
+
+
+
+
+
+
+
 
 
 [[items]]
@@ -440,14 +449,6 @@ url = "https://labour.mp.gov.in/"
 svgicon = "/icons/shop.svg"
 
 [[items]]
-title = "ABHA Health Card"
-description = "आयुष्मान भारत हेल्थ अकाउंट और ABHA कार्ड"
-badge = "Health"
-badgeClass = "new"
-url = "https://abha.abdm.gov.in/"
-svgicon = "/icons/health.svg"
-
-[[items]]
 title = "Jeevan Bima"
 description = "जीवन बीमा योजनाएं और ऑनलाइन पॉलिसी सेवाएं"
 badge = "Insurance"
@@ -462,8 +463,6 @@ badge = "Insurance"
 badgeClass = "hot"
 url = "https://policyholder.gov.in/"
 svgicon = "/icons/vehicle-insurance.svg"
-
-
 
 [[items]]
 title = "Udyam Registration"
