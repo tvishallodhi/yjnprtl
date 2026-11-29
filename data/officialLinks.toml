@@ -149,8 +149,53 @@ badgeClass = "info"
 url = "/vehicle-registration-certificate-rc/"
 svgicon = "/icons/vehicle.svg"
 
+[[items]]
+title = "Pension Apply / Status"
+description = "मध्य प्रदेश सामाजिक सुरक्षा पेंशन आवेदन और स्थिति"
+badge = "Pension"
+badgeClass = "new"
+url = "/mp-social-security-pension-yojana/"
+svgicon = "/icons/pension.svg"
 
+[[items]]
+title = "UDID Disability Card"
+description = "दिव्यांगजन प्रमाण पत्र और UDID कार्ड के लिए आवेदन"
+badge = "UDID"
+badgeClass = "new"
+url = "/udid-Unique-Disability-ID/"
+svgicon = "/icons/health.svg"
 
+[[items]]
+title = "Vivah Sahayata"
+description = "मध्य प्रदेश विवाह एवं निकाह सहायता योजनाएं"
+badge = "MP Scheme"
+badgeClass = "hot"
+url = "/cm-kanya-vivah-yojana/"
+svgicon = "/icons/certificate.svg"
+
+[[items]]
+title = "Jeevan Pramaan Patra"
+description = "पेंशनभोगियों के लिए डिजिटल जीवन प्रमाण पत्र"
+badge = "Pension"
+badgeClass = "new"
+url = "/jeevan-pramaan-life-certificate/"
+svgicon = "/icons/jeevan-pramaan.svg"
+
+[[items]]
+title = "Krishi Yantra Anudan"
+description = "कृषि यंत्रों पर अनुदान और ऑनलाइन आवेदन"
+badge = "Agriculture"
+badgeClass = "hot"
+url = "/mp-ekrishi-yantra-anudan-yojana/"
+svgicon = "/icons/tractor.svg"
+
+[[items]]
+title = "Business Loan"
+description = "प्रधानमंत्री मुद्रा योजना के अंतर्गत बिजनेस लोन आवेदन"
+badge = "Loan"
+badgeClass = "new"
+url = "/pm-mudra-yojana/"
+svgicon = "/icons/loan.svg"
 
 
 
@@ -243,21 +288,8 @@ badgeClass = "new"
 url = "https://mprojgar.gov.in/"
 svgicon = "/icons/rojgar.svg"
 
-[[items]]
-title = "SSC Exam Calendar"
-description = "SSC परीक्षाओं का वार्षिक कैलेंडर"
-badge = "Calendar"
-badgeClass = "info"
-url = "https://ssc.gov.in/"
-svgicon = "/icons/calendar.svg"
 
-[[items]]
-title = "ESB Exam Calendar"
-description = "मध्य प्रदेश कर्मचारी चयन मंडल परीक्षा कैलेंडर"
-badge = "Exam"
-badgeClass = "info"
-url = "https://esb.mp.gov.in/"
-svgicon = "/icons/calendar.svg"
+
 
 [[items]]
 title = "Central Government"
@@ -332,9 +364,6 @@ badgeClass = "hot"
 url = "https://pfms.nic.in/"
 svgicon = "/icons/payment.svg"
 
-
-
-
 [[items]]
 title = "E-Challan"
 description = "ट्रैफिक चालान की स्थिति और ऑनलाइन भुगतान"
@@ -351,23 +380,6 @@ badgeClass = "hot"
 url = "https://myaadhaar.uidai.gov.in/"
 svgicon = "/icons/bank.svg"
 
-[[items]]
-title = "Pension Apply / Status"
-description = "मध्य प्रदेश सामाजिक सुरक्षा पेंशन आवेदन और स्थिति"
-badge = "Pension"
-badgeClass = "new"
-url = "https://socialsecurity.mp.gov.in/"
-svgicon = "/icons/pension.svg"
-
-[[items]]
-title = "Aadhaar eKYC"
-description = "आधार ऑनलाइन सेवाएं और eKYC संबंधित सुविधाएं"
-badge = "Aadhaar"
-badgeClass = "info"
-url = "https://myaadhaar.uidai.gov.in/"
-svgicon = "/icons/aadhaar.svg"
-
-
 
 [[items]]
 title = "Railway Reservation"
@@ -376,14 +388,6 @@ badge = "Railway"
 badgeClass = "new"
 url = "https://www.irctc.co.in/"
 svgicon = "/icons/train.svg"
-
-[[items]]
-title = "Krishi Yantra Anudan"
-description = "कृषि यंत्रों पर अनुदान और ऑनलाइन आवेदन"
-badge = "Agriculture"
-badgeClass = "hot"
-url = "https://mpdage.mp.gov.in/"
-svgicon = "/icons/tractor.svg"
 
 [[items]]
 title = "PM Shram Yogi Maandhan"
@@ -417,13 +421,7 @@ badgeClass = "hot"
 url = "https://epravesh.mponline.gov.in/"
 svgicon = "/icons/college.svg"
 
-[[items]]
-title = "Business Loan"
-description = "प्रधानमंत्री मुद्रा योजना के अंतर्गत बिजनेस लोन आवेदन"
-badge = "Loan"
-badgeClass = "new"
-url = "https://www.jansamarth.in/"
-svgicon = "/icons/loan.svg"
+
 
 [[items]]
 title = "Food Licence"
@@ -465,13 +463,7 @@ badgeClass = "hot"
 url = "https://policyholder.gov.in/"
 svgicon = "/icons/vehicle-insurance.svg"
 
-[[items]]
-title = "Jeevan Pramaan Patra"
-description = "पेंशनभोगियों के लिए डिजिटल जीवन प्रमाण पत्र"
-badge = "Pension"
-badgeClass = "new"
-url = "https://jeevanpramaan.gov.in/"
-svgicon = "/icons/jeevan-pramaan.svg"
+
 
 [[items]]
 title = "Udyam Registration"
@@ -531,21 +523,7 @@ badgeClass = "info"
 url = "https://socialjustice.mp.gov.in/social-assistance"
 svgicon = "/icons/certificate.svg"
 
-[[items]]
-title = "UDID Disability Card"
-description = "दिव्यांगजन प्रमाण पत्र और UDID कार्ड के लिए आवेदन"
-badge = "UDID"
-badgeClass = "new"
-url = "https://www.swavlambancard.gov.in/"
-svgicon = "/icons/health.svg"
 
-[[items]]
-title = "Vivah Sahayata"
-description = "मध्य प्रदेश विवाह एवं निकाह सहायता योजनाएं"
-badge = "MP Scheme"
-badgeClass = "hot"
-url = "https://socialjustice.mp.gov.in/"
-svgicon = "/icons/certificate.svg"
 
 [[items]]
 title = "PM Suraksha Bima Yojana (PMSBY)"
