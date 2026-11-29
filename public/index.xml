@@ -1,4 +1,66 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Yojana Portal</title><link>http://localhost:1313/</link><description>Recent content on Yojana Portal</description><generator>Hugo</generator><language>en</language><lastBuildDate>Sun, 29 Nov 2026 10:20:48 +0530</lastBuildDate><atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml"/><item><title>Ration Card Apply Online 2026 – आवेदन, डाउनलोड और स्टेटस चेक</title><link>http://localhost:1313/ration-card/</link><pubDate>Sun, 29 Nov 2026 10:20:48 +0530</pubDate><guid>http://localhost:1313/ration-card/</guid><description/></item><item><title>UDID Card 2026: Unique Disability ID Card (दिव्यांग प्रमाण पत्र) ऑनलाइन आवेदन और डाउनलोड</title><link>http://localhost:1313/udid-Unique-Disability-ID/</link><pubDate>Sun, 29 Nov 2026 09:42:33 +0530</pubDate><guid>http://localhost:1313/udid-Unique-Disability-ID/</guid><description>&lt;div class="yp-table-wrapper">
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Yojana Portal</title><link>http://localhost:1313/</link><description>Recent content on Yojana Portal</description><generator>Hugo</generator><language>en</language><lastBuildDate>Sun, 29 Nov 2026 10:57:34 +0530</lastBuildDate><atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml"/><item><title>ABHA Health ID Card 2026: ऑनलाइन बनाएं एवं डाउनलोड करें</title><link>http://localhost:1313/abha-health-id-card/</link><pubDate>Sun, 29 Nov 2026 10:57:34 +0530</pubDate><guid>http://localhost:1313/abha-health-id-card/</guid><description>&lt;div class="yp-table-wrapper">
+ &lt;div class="table-responsive">
+ &lt;table class="yp-table">
+ &lt;thead>
+ &lt;tr>
+ &lt;th>विवरण&lt;/th>
+ &lt;th>महत्वपूर्ण जानकारी&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>ABHA Number&lt;/td>
+ &lt;td>यह 14 अंकों की यूनिक डिजिटल स्वास्थ्य पहचान संख्या होती है, जिसका उपयोग स्वास्थ्य रिकॉर्ड को लिंक करने के लिए किया जाता है।&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>ABHA Address&lt;/td>
+ &lt;td>यह एक यूनिक डिजिटल यूजरनेम होता है, जैसे username@abdm, जिसके माध्यम से स्वास्थ्य रिकॉर्ड को एक्सेस और शेयर किया जा सकता है।&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>ABHA Number और Address&lt;/td>
+ &lt;td>दोनों अलग-अलग होते हैं। ABHA Number 14 अंकों की पहचान संख्या है, जबकि ABHA Address एक याद रखने योग्य यूजरनेम है।&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>स्वास्थ्य रिकॉर्ड लिंक करना&lt;/td>
+ &lt;td>ABDM से जुड़े अस्पतालों और लैब में उपलब्ध मेडिकल रिकॉर्ड को ABHA के साथ लिंक किया जा सकता है।&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>मेडिकल रिकॉर्ड की सुरक्षा&lt;/td>
+ &lt;td>स्वास्थ्य रिकॉर्ड साझा करने के लिए व्यक्ति की सहमति आवश्यक होती है।&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>रिकॉर्ड शेयर करने की अनुमति&lt;/td>
+ &lt;td>व्यक्ति अपनी पसंद के अनुसार रिकॉर्ड साझा करने की अनुमति दे सकता है और दी गई सहमति वापस भी ले सकता है।&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>क्या ABHA अनिवार्य है?&lt;/td>
+ &lt;td>नहीं, ABHA बनवाना पूरी तरह स्वैच्छिक है। किसी व्यक्ति को इसे बनवाने के लिए बाध्य नहीं किया जाता है।&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>ABHA Card Deactivate&lt;/td>
+ &lt;td>व्यक्ति अपनी इच्छा से ABHA नंबर को अस्थायी रूप से निष्क्रिय करने का अनुरोध कर सकता है।&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>ABHA Card Delete&lt;/td>
+ &lt;td>व्यक्ति आधिकारिक पोर्टल के माध्यम से अपना ABHA नंबर स्थायी रूप से हटाने का अनुरोध भी कर सकता है।&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>निजी अस्पताल में उपयोग&lt;/td>
+ &lt;td>ABHA का उपयोग निजी अस्पतालों में भी किया जा सकता है, बशर्ते संबंधित अस्पताल ABDM इकोसिस्टम से जुड़ा हो।&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>ABHA Mobile App&lt;/td>
+ &lt;td>मोबाइल ऐप के माध्यम से डिजिटल मेडिकल रिकॉर्ड देखना, मैनेज करना और सहमति के आधार पर शेयर करना संभव है।&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>ABHA Card की वैधता&lt;/td>
+ &lt;td>ABHA नंबर के लिए कोई नियमित वार्षिक नवीनीकरण प्रक्रिया निर्धारित नहीं है।&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+ &lt;/table>
+ &lt;/div>
+&lt;/div>
+&lt;div class="yp-table-wrapper"> &lt;/div></description></item><item><title>Ration Card Apply Online 2026 – आवेदन, डाउनलोड और स्टेटस चेक</title><link>http://localhost:1313/ration-card/</link><pubDate>Sun, 29 Nov 2026 10:20:48 +0530</pubDate><guid>http://localhost:1313/ration-card/</guid><description/></item><item><title>UDID Card 2026: Unique Disability ID Card (दिव्यांग प्रमाण पत्र) ऑनलाइन आवेदन और डाउनलोड</title><link>http://localhost:1313/udid-Unique-Disability-ID/</link><pubDate>Sun, 29 Nov 2026 09:42:33 +0530</pubDate><guid>http://localhost:1313/udid-Unique-Disability-ID/</guid><description>&lt;div class="yp-table-wrapper">
  &lt;div class="table-responsive">
  &lt;table class="yp-table">
  &lt;caption class="fw-bold text-center">
