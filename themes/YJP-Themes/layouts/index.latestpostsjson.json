@@ -1,0 +1,15 @@
+{{- $posts := first 10 (sort site.RegularPages "Date" "desc") -}}
+{{- $result := slice -}}
+
+{{- range $posts -}}
+    {{- $item := dict
+        "title" (.Params.headline | default (.Params.seo_title | default .Title))
+        "date" (.Date.Format "2006-01-02")
+        "url" .RelPermalink
+        "type" (.Params.post_type | default (index .Params "post-type") | default "")
+        "image" (.Params.image | default (.Params.imagePoster | default ""))
+    -}}
+    {{- $result = $result | append $item -}}
+{{- end -}}
+
+{{- $result | jsonify | safeHTML -}}

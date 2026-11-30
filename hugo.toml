@@ -77,6 +77,19 @@ mediaType = "application/json"
   isPlainText = true
   notAlternative = true
 
+  [outputFormats.latestpostsjson]
+mediaType = "application/json"
+baseName = "latest-posts"
+isPlainText = true
+notAlternative = true
+
+[outputFormats.SocialUpdateJSON]
+mediaType = "application/json"
+baseName = "social-update"
+isPlainText = true
+notAlternative = true
+
+
 [outputFormats]
   [outputFormats.NotifJSON]
     mediaType = "application/json"
@@ -87,7 +100,7 @@ mediaType = "application/json"
     
 
 [outputs]
-   home = ["HTML", "RSS", "SitemapIndex", "SitemapPages", "SitemapJobs", "SitemapYojana", "SitemapEducation" , "LatestJobsJSON", "SchemesJSON", "OfficialLinksJSON", "NotifJSON", "socialmediajson", "postsnumber"]
+   home = ["HTML", "RSS", "SitemapIndex", "SitemapPages", "SitemapJobs", "SitemapYojana", "SitemapEducation" , "LatestJobsJSON", "SchemesJSON", "OfficialLinksJSON", "NotifJSON", "socialmediajson", "postsnumber", "LatestPostsJSON", "SocialUpdateJSON"]
   section = ["HTML", "RSS"]
   taxonomy = ["HTML", "RSS"]
   term = ["HTML", "RSS"]

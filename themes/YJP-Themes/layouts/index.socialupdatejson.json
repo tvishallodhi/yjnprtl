@@ -1,0 +1,32 @@
+[
+  {{- range $i, $p := first 20 (where site.RegularPages "Section" "ne" "farmate").ByDate.Reverse -}}
+  {{- if $i }},{{ end }}
+  {
+    "id": {{ $p.File.UniqueID | default $p.RelPermalink | jsonify }},
+
+    "title": {{ $p.Params.headline | default ($p.Params.seo_title | default $p.Title) | jsonify }},
+
+    "content": {{ with $p.Params.Hindi_Sharing }}{{ index . 0 | jsonify }}{{ else }}{{ with $p.Params.Description }}{{ . | jsonify }}{{ else }}{{ $p.Summary | plainify | jsonify }}{{ end }}{{ end }},
+
+    "type": "image",
+
+    "sender": "YOJNA PORTAL",
+
+    "sender_id": "yojnaportal",
+
+    "sender_logo": "https://www.yojnaportal.com/favicon.ico",
+
+    "sender_website": "https://www.yojnaportal.com",
+
+    "image_url": {{ with $p.Params.imagePoster }}{{ . | absURL | jsonify }}{{ else }}{{ with $p.Params.imageBanner }}{{ . | absURL | jsonify }}{{ else }}{{ "" | jsonify }}{{ end }}{{ end }},
+
+    "image_download_allowed": false,
+
+    "link_url": {{ $p.Permalink | jsonify }},
+
+    "pin": false,
+
+    "publish_at": {{ $p.Date.Format "2006-01-02T15:04:05Z07:00" | jsonify }}
+  }
+  {{- end }}
+]
