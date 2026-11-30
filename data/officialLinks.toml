@@ -238,6 +238,13 @@ url = "/mptaas-scholarship-portal/"
 svgicon = "/icons/student.svg"
 
 
+[[items]]
+title = "National Scholarship"
+description = "राष्ट्रीय छात्रवृत्ति पोर्टल पर आवेदन"
+badge = "Scholarship"
+badgeClass = "hot"
+url = "/nsp-otr-registration/"
+svgicon = "/icons/scholarship.svg"
 
 
 
@@ -322,15 +329,6 @@ badge = "MP Portal"
 badgeClass = "new"
 url = "https://www.mponline.gov.in/"
 svgicon = "/icons/online.svg"
-
-
-[[items]]
-title = "National Scholarship"
-description = "राष्ट्रीय छात्रवृत्ति पोर्टल पर आवेदन"
-badge = "Scholarship"
-badgeClass = "hot"
-url = "https://scholarships.gov.in/"
-svgicon = "/icons/scholarship.svg"
 
 [[items]]
 title = "UPSC Online"
