@@ -1,0 +1,22 @@
+{{- $today := now.Format "2006-01-02" -}}
+{{- $jobs := 0 -}}
+{{- $schemes := 0 -}}
+
+{{- range site.RegularPages -}}
+    {{- if eq (.Date.Format "2006-01-02") $today -}}
+        {{- $type := .Params.post_type | default (index .Params "post-type") -}}
+
+        {{- if eq $type "latest-jobs" -}}
+            {{- $jobs = add $jobs 1 -}}
+        {{- else if eq $type "schemes" -}}
+            {{- $schemes = add $schemes 1 -}}
+        {{- end -}}
+    {{- end -}}
+{{- end -}}
+
+{{- dict
+    "date" $today
+    "jobs" $jobs
+    "schemes" $schemes
+    "total" (add $jobs $schemes)
+    | jsonify | safeHTML -}}

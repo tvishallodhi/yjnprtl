@@ -65,6 +65,18 @@ mediaType = "application/json"
   isPlainText = true
   notAlternative = true
 
+  [outputFormats.socialmediaJSON]
+mediaType = "application/json"
+  baseName = "social-media-links"
+  isPlainText = true
+  notAlternative = true
+
+  [outputFormats.postsnumber]
+mediaType = "application/json"
+  baseName = "post-number"
+  isPlainText = true
+  notAlternative = true
+
 [outputFormats]
   [outputFormats.NotifJSON]
     mediaType = "application/json"
@@ -72,8 +84,10 @@ mediaType = "application/json"
     isPlainText = true
     notAlternative = true
 
+    
+
 [outputs]
-   home = ["HTML", "RSS", "SitemapIndex", "SitemapPages", "SitemapJobs", "SitemapYojana", "SitemapEducation" , "LatestJobsJSON", "SchemesJSON", "OfficialLinksJSON", "NotifJSON"]
+   home = ["HTML", "RSS", "SitemapIndex", "SitemapPages", "SitemapJobs", "SitemapYojana", "SitemapEducation" , "LatestJobsJSON", "SchemesJSON", "OfficialLinksJSON", "NotifJSON", "socialmediajson", "postsnumber"]
   section = ["HTML", "RSS"]
   taxonomy = ["HTML", "RSS"]
   term = ["HTML", "RSS"]

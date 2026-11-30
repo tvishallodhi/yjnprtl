@@ -1,17 +1,20 @@
 [[social]]
 id = "whatsapp"
 name = "WhatsApp"
+hi_name = "व्हाट्सअप"
 icon = "/icons/whatsapp.svg"
 link = "https://whatsapp.com/channel/0029VbBjxaz7oQhZq13M9E3Y"
 
 [[social]]
 id = "telegram"
+hi_name = "टेलीग्राम"
 name = "Telegram"
 icon = "/icons/telegram.svg"
 link = "https://telegram.me/yojanaportalofficial"
 
 [[social]]
 id = "facebook"
+hi_name = "फेसबुक"
 name = "Facebook"
 icon = "/icons/facebook.svg"
 link = "https://www.facebook.com/yojanaportalfb"
@@ -19,16 +22,19 @@ link = "https://www.facebook.com/yojanaportalfb"
 [[social]]
 id = "instagram"
 name = "Instagram"
+hi_name = "इस्टाग्राम"
 icon = "/icons/instagram.svg"
 link = "https://www.instagram.com/yojanaportalofficial"
 
 [[social]]
 id = "youtube"
+hi_name = "यूट्यूब"
 name = "YouTube"
 icon = "/icons/youtube.svg"
 link = "https://www.youtube.com/@yojanaportalofficial"
 
 [[social]]
+hi_name = "X-ट्विटर"
 id = "x-twitter"
 name = "X (Twitter)"
 icon = "/icons/x-twitter.svg"

@@ -1,0 +1,14 @@
+{{- $social := slice -}}
+
+{{- range site.Data.social.social -}}
+  {{- $item := dict
+    "id" .id
+    "name" .name
+    "hi_name" .hi_name
+    "icon" .icon
+    "link" .link
+  -}}
+  {{- $social = $social | append $item -}}
+{{- end -}}
+
+{{- $social | jsonify | safeHTML -}}
