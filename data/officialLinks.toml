@@ -221,6 +221,21 @@ badgeClass = ""
 url = "/eshram-card/"
 svgicon = "/icons/eshram.svg"
 
+[[items]]
+title = "ABC Card / APAAR ID"
+description = "छात्रों की APAAR ID और Academic Bank of Credits सेवाएं"
+badge = "Students"
+badgeClass = "new"
+url = "/abc-apaar-id-card/"
+svgicon = "/icons/student.svg"
+
+[[items]]
+title = "MPTAAS Profile"
+description = "MPTAAS प्रोफाइल और छात्रवृत्ति सेवाएं"
+badge = "Scholarship"
+badgeClass = "new"
+url = "/mptaas-scholarship-portal/"
+svgicon = "/icons/student.svg"
 
 
 
@@ -272,14 +287,6 @@ badgeClass = ""
 url = "https://mpeb.mponline.gov.in/mpebnew"
 svgicon = "/icons/electricity.svg"
 
-
-[[items]]
-title = "MPTAAS Profile"
-description = "MPTAAS प्रोफाइल और छात्रवृत्ति सेवाएं"
-badge = "Scholarship"
-badgeClass = "new"
-url = "https://www.tribal.mp.gov.in/MPTAAS"
-svgicon = "/icons/student.svg"
 
 [[items]]
 title = "MPESB Profile"
@@ -496,13 +503,6 @@ badgeClass = "hot"
 url = "https://digipayweb.csccloud.in/"
 svgicon = "/icons/aeps.svg"
 
-[[items]]
-title = "ABC Card / APAAR ID"
-description = "छात्रों की APAAR ID और Academic Bank of Credits सेवाएं"
-badge = "Students"
-badgeClass = "new"
-url = "https://www.abc.gov.in/"
-svgicon = "/icons/student.svg"
 
 [[items]]
 title = "Jan Aadhaar Card"

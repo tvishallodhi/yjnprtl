@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Redirecting...</title>
+</head>
+<body>
+    <p>Opening...</p>
+
+    <script>
+        
+        const params = new URLSearchParams(window.location.search);
+        const base64Pdf = params.get('pdf');
+
+        if (base64Pdf) {
+            try {
+                
+                const decodedPath = atob(base64Pdf);
+
+                
+                const baseUrl = 'https://pdf.v2kcomputers.com';
+
+                
+                const finalUrl = `${baseUrl}${decodedPath}`;
+
+                
+                const newBase64Url = btoa(finalUrl);
+
+                
+                const newUrl = `https://www.yojnaportal.com/download?pdf=${newBase64Url}`;
+                
+                
+                window.location.href = newUrl;
+            } catch (error) {
+                console.error('Error decoding base64:', error);
+                
+                window.location.href = 'https://yojnaportal.com';
+            }
+        } else {
+            
+            window.location.href = 'https://yojnaportal.com';
+        }
+    </script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"a751bb6316cf44b48f7cb60e5507c01e","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>
