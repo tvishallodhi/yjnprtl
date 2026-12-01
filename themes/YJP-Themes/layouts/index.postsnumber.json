@@ -1,9 +1,18 @@
 {{- $today := now.Format "2006-01-02" -}}
 {{- $jobs := 0 -}}
 {{- $schemes := 0 -}}
+{{- $website := 0 -}}
 
 {{- range site.RegularPages -}}
-    {{- if eq (.Date.Format "2006-01-02") $today -}}
+    {{- $date := .Date.Format "2006-01-02" -}}
+    {{- $lastmod := .Lastmod.Format "2006-01-02" -}}
+
+    {{- $isNew := eq $date $today -}}
+    {{- $isUpdated := eq $lastmod $today -}}
+
+    {{- if or $isNew $isUpdated -}}
+        {{- $website = add $website 1 -}}
+
         {{- $type := .Params.post_type | default (index .Params "post-type") -}}
 
         {{- if eq $type "latest-jobs" -}}
@@ -16,7 +25,8 @@
 
 {{- dict
     "date" $today
-    "jobs" $jobs
+    "website_update" $website
     "schemes" $schemes
-    "total" (add $jobs $schemes)
+    "jobs" $jobs
+    "total" (add $schemes $jobs)
     | jsonify | safeHTML -}}

@@ -89,6 +89,11 @@ baseName = "social-update"
 isPlainText = true
 notAlternative = true
 
+[outputFormats.ChannelJSON]
+mediaType = "application/json"
+baseName = "channel"
+isPlainText = true
+notAlternative = true
 
 [outputFormats]
   [outputFormats.NotifJSON]
@@ -100,7 +105,7 @@ notAlternative = true
     
 
 [outputs]
-   home = ["HTML", "RSS", "SitemapIndex", "SitemapPages", "SitemapJobs", "SitemapYojana", "SitemapEducation" , "LatestJobsJSON", "SchemesJSON", "OfficialLinksJSON", "NotifJSON", "socialmediajson", "postsnumber", "LatestPostsJSON", "SocialUpdateJSON"]
+   home = ["HTML", "RSS", "SitemapIndex", "SitemapPages", "SitemapJobs", "SitemapYojana", "SitemapEducation" , "LatestJobsJSON", "SchemesJSON", "OfficialLinksJSON", "NotifJSON", "socialmediajson", "postsnumber", "LatestPostsJSON", "SocialUpdateJSON", "ChannelJSON"]
   section = ["HTML", "RSS"]
   taxonomy = ["HTML", "RSS"]
   term = ["HTML", "RSS"]
