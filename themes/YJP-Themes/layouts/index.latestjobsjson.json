@@ -2,19 +2,33 @@
 {{- $apprentice := where site.RegularPages "Section" "apprentice" -}}
 {{- $jobs := union $latestJobs $apprentice -}}
 {{- $jobs = $jobs.ByDate.Reverse -}}
+
 [
+{{- $first := true -}}
 {{- range $index, $job := $jobs -}}
-{{- if $index }},{{ end -}}
-{
-    "id": {{ $job.File.UniqueID | default (printf "job-%d" $index) | jsonify }},
-    "title": {{ with $job.Params.recommended_name }}{{ . | jsonify }}{{ else }}{{ $job.Title | jsonify }}{{ end }},
-    "department": {{ with $job.Params.department }}{{ . | jsonify }}{{ else }}{{ "" | jsonify }}{{ end }},
-    "total_posts": {{ with $job.Params.totalposts }}{{ . | jsonify }}{{ else }}{{ "" | jsonify }}{{ end }},
-    "qualification": {{ with $job.Params.qualification }}{{ . | jsonify }}{{ else }}{{ "" | jsonify }}{{ end }},
-    "post_date": {{ $job.Date.Format "2006-01-02" | jsonify }},
-    "begin_date": {{ with $job.Params.begindate }}{{ . | jsonify }}{{ else }}{{ "" | jsonify }}{{ end }},
-    "lastdate": {{ with $job.Params.lastdate }}{{ . | jsonify }}{{ else }}{{ "" | jsonify }}{{ end }},
-    "url": {{ printf "https://yojanaportal.com%s" $job.RelPermalink | jsonify }}
-}
+
+    {{- $admitcard := lower (printf "%v" ($job.Params.admitcard | default "")) -}}
+    {{- $result := lower (printf "%v" ($job.Params.result | default "")) -}}
+
+    {{- if and (ne $admitcard "yes") (ne $result "yes") -}}
+
+        {{- if not $first }},{{ end -}}
+        {{- $first = false -}}
+
+        {
+            "id": {{ $job.File.UniqueID | default (printf "job-%d" $index) | jsonify }},
+            "title": {{ with $job.Params.recommended_name }}{{ . | jsonify }}{{ else }}{{ $job.Title | jsonify }}{{ end }},
+             "hi_title": {{ with $job.Params.hi_title }}{{ . | jsonify }}{{ else }}{{ with $job.Params.seo_title }}{{ . | jsonify }}{{ else }}{{ "" | jsonify }}{{ end }}{{ end }},
+            "department": {{ with $job.Params.department }}{{ . | jsonify }}{{ else }}{{ "" | jsonify }}{{ end }},
+            "total_posts": {{ with $job.Params.totalpost }}{{ . | jsonify }}{{ else }}{{ "" | jsonify }}{{ end }},
+            "qualification": {{ with $job.Params.qualification }}{{ . | jsonify }}{{ else }}{{ "" | jsonify }}{{ end }},
+            "post_date": {{ $job.Date.Format "2006-01-02" | jsonify }},
+            "begin_date": {{ with $job.Params.begindate }}{{ . | jsonify }}{{ else }}{{ "" | jsonify }}{{ end }},
+            "lastdate": {{ with $job.Params.lastdate }}{{ . | jsonify }}{{ else }}{{ "" | jsonify }}{{ end }},
+            "icon": {{ with $job.Params.icon }}{{ . | jsonify }}{{ else }}{{ "icons/default.svg" | jsonify }}{{ end }},
+            "url": {{ printf "https://yojanaportal.com%s" $job.RelPermalink | jsonify }}
+        }
+
+    {{- end -}}
 {{- end -}}
 ]
