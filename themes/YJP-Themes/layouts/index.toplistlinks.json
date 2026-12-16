@@ -1,0 +1,49 @@
+{{- $today := now.Format "2006-01-02" -}}
+{{- $validPages := where site.RegularPages "Params.activedate" "ge" $today -}}
+
+{{- /* Pinned और Normal पोस्ट्स को अलग करें */ -}}
+{{- $pinnedFirst := first 1 (sort (where $validPages "Params.pin" "==" "first") "Date" "desc") -}}
+{{- $pinnedLast  := first 1 (sort (where $validPages "Params.pin" "==" "last") "Date" "desc") -}}
+{{- $normal      := sort (where (where $validPages "Params.pin" "!=" "first") "Params.pin" "!=" "last") "Date" "desc" -}}
+
+{{- /* बाकी बचे स्लॉट्स (20 - pinned की संख्या) के लिए लेटेस्ट पोस्ट्स लें */ -}}
+{{- $remainingCount := sub 20 (add (len $pinnedFirst) (len $pinnedLast)) -}}
+{{- $latestNormal   := first $remainingCount $normal -}}
+
+{{- /* सभी को एक लिस्ट में मिलाएं (कुल अधिकतम 20) */ -}}
+{{- $pages := slice -}}
+{{- range $pinnedFirst }}{{- $pages = $pages | append . -}}{{- end -}}
+{{- range $latestNormal }}{{- $pages = $pages | append . -}}{{- end -}}
+{{- range $pinnedLast }}{{- $pages = $pages | append . -}}{{- end -}}
+
+{{- $list := slice -}}
+
+{{- range $pages -}}
+  {{- $item := dict
+    "title" .Title
+    "url" .RelPermalink
+    "date" (.Date.Format "2006-01-02")
+    "activedate" (printf "%v" .Params.activedate)
+  -}}
+
+  {{- with .Params.RecommendName -}}
+    {{- $item = merge $item (dict "recommend_name" .) -}}
+  {{- end -}}
+
+  {{- with .Params.pin -}}
+    {{- $item = merge $item (dict "pin" .) -}}
+  {{- end -}}
+
+  {{- $ptype := or (index .Params "post_type") (index .Params "post-type") -}}
+  {{- with $ptype -}}
+    {{- $item = merge $item (dict "post_type" .) -}}
+  {{- end -}}
+
+  {{- with .Params.icon -}}
+    {{- $item = merge $item (dict "icon" .) -}}
+  {{- end -}}
+
+  {{- $list = $list | append $item -}}
+{{- end -}}
+
+{{- $list | jsonify -}}

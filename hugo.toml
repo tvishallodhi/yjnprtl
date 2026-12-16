@@ -95,6 +95,12 @@ baseName = "channel"
 isPlainText = true
 notAlternative = true
 
+[outputFormats.toplistlinks]
+mediaType = "application/json"
+baseName = "top-list-links"
+isPlainText = true
+notAlternative = true
+
 [outputFormats]
   [outputFormats.NotifJSON]
     mediaType = "application/json"
@@ -105,7 +111,7 @@ notAlternative = true
     
 
 [outputs]
-   home = ["HTML", "RSS", "SitemapIndex", "SitemapPages", "SitemapJobs", "SitemapYojana", "SitemapEducation" , "LatestJobsJSON", "SchemesJSON", "OfficialLinksJSON", "NotifJSON", "socialmediajson", "postsnumber", "LatestPostsJSON", "SocialUpdateJSON", "ChannelJSON"]
+   home = ["HTML", "RSS", "SitemapIndex", "SitemapPages", "SitemapJobs", "SitemapYojana", "SitemapEducation" , "LatestJobsJSON", "SchemesJSON", "OfficialLinksJSON", "NotifJSON", "socialmediajson", "postsnumber", "LatestPostsJSON", "SocialUpdateJSON", "ChannelJSON", "toplistlinks"]
   section = ["HTML", "RSS"]
   taxonomy = ["HTML", "RSS"]
   term = ["HTML", "RSS"]
