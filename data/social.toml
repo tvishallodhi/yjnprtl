@@ -3,7 +3,7 @@ id = "whatsapp"
 name = "WhatsApp"
 hi_name = "व्हाट्सअप"
 icon = "/icons/whatsapp.svg"
-link = "https://whatsapp.com/channel/0029VbBjxaz7oQhZq13M9E3Y"
+link = "https://whatsapp.com/channel/0029Vb5gJB8EAKW6dhSyZ83O"
 
 [[social]]
 id = "telegram"
@@ -17,7 +17,7 @@ id = "facebook"
 hi_name = "फेसबुक"
 name = "Facebook"
 icon = "/icons/facebook.svg"
-link = "https://www.facebook.com/yojanaportalfb"
+link = "https://www.facebook.com/yojnaportal"
 
 [[social]]
 id = "instagram"
@@ -31,7 +31,7 @@ id = "youtube"
 hi_name = "यूट्यूब"
 name = "YouTube"
 icon = "/icons/youtube.svg"
-link = "https://www.youtube.com/@yojanaportalofficial"
+link = "https://www.youtube.com/@YojnaPortal"
 
 [[social]]
 hi_name = "X-ट्विटर"

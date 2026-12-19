@@ -40,6 +40,41 @@
   color: #1e293b;
 }
 
+
+/* Post-wise Tables */
+.table-scroll,
+.section-block .table-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin: 1rem 0;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+}
+
+table,
+.section-block table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.95rem;
+}
+
+th, td,
+.section-block table th,
+.section-block table td {
+  padding: 10px 14px;
+  border: 1px solid var(--border-color);
+  vertical-align: top;
+}
+
+th,
+.section-block table thead th {
+  background-color: var(--bg-secondary);
+  font-weight: 600;
+  color: var(--text-dark);
+  white-space: nowrap;
+}
+
 /* Common sections */
 .howto .section,
 .howto .scheme-box,
