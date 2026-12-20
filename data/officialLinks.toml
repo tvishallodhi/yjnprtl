@@ -269,7 +269,6 @@ badgeClass = "info"
 url = "/mp-gumasta-licence/"
 svgicon = "/icons/shop.svg"
 
-
 [[items]]
 title = "Antyeshti Sahayata"
 description = "मध्य प्रदेश अंत्येष्टि सहायता योजना की जानकारी"
@@ -278,7 +277,13 @@ badgeClass = "info"
 url = "/sambal-card/"
 svgicon = "/icons/certificate.svg"
 
-
+[[items]]
+title = "Rojgar Panjiyan"
+description = "मध्य प्रदेश रोजगार पंजीयन और नवीनीकरण"
+badge = "Registration"
+badgeClass = "new"
+url = "/rojgar-panjiyan-mp/"
+svgicon = "/icons/rojgar.svg"
 
 
 
@@ -334,14 +339,6 @@ badge = "MPESB"
 badgeClass = "hot"
 url = "https://esb.mp.gov.in/"
 svgicon = "/icons/profile.svg"
-
-[[items]]
-title = "Rojgar Panjiyan"
-description = "मध्य प्रदेश रोजगार पंजीयन और नवीनीकरण"
-badge = "Registration"
-badgeClass = "new"
-url = "https://mprojgar.gov.in/"
-svgicon = "/icons/rojgar.svg"
 
 
 [[items]]
