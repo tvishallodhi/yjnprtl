@@ -111,6 +111,8 @@
  <div class="gcse-searchresults-only"></div>
 {{ $searchCSS := resources.Get "css/pages/search.css" | minify | fingerprint }}
 <link rel="stylesheet" href="{{ $searchCSS.RelPermalink }}">
+{{ $searchJS := resources.Get "js/pages/search.js" | minify | fingerprint }}
+<script src="{{ $searchJS.RelPermalink }}" defer></script>
 
 
 <script>

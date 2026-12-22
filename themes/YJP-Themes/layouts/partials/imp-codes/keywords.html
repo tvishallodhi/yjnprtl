@@ -13,18 +13,18 @@
   <div class="related-keywords">
 
     {{ with $name }}
-    <a href="https://www.google.com/search?q={{ . | urlquery }}+site%3Ayojanaportal.com"
+    <a href="#?q={{ . | urlquery }}+site%3Ayojanaportal.com"
        class="keyword-tag google-keyword"
        target="_blank"
        rel="noopener noreferrer">
-      🔎<b>Google</b> : {{ . }} 
+       {{ . }} 
     </a>
     {{ end }}
 
     {{ range $keywords }}
-    <a href="/search?q={{ . | urlquery }}"
+    <a href="#?q={{ . | urlquery }}"
        class="keyword-tag">
-      🔎 {{ . }}
+       {{ . }}
     </a>
     {{ end }}
 
