@@ -9,7 +9,7 @@
 
   // Configuration Constants
   const CONFIG = {
-    indexUrls: ['/index.json', '/search/index.json'],
+    indexUrls: ['/index.json', '/latest-jobs.json'],
     pageSize: 20,
     maxSuggestions: 5,
     maxRecent: 20,

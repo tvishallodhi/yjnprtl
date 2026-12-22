@@ -16,6 +16,12 @@ enableRobotsTXT = true
 [mediaTypes."application/sitemap+xml"]
   suffixes = ["xml"]
 
+  [outputFormats.JSON]
+  mediaType = "application/json"
+  baseName = "index"
+  isPlainText = true
+  notAlternative = true
+
 # 2. कस्टम आउटपुट फॉर्मेट्स
 [outputFormats.SitemapIndex]
   mediaType = "application/sitemap+xml"
@@ -111,7 +117,7 @@ notAlternative = true
     
 
 [outputs]
-   home = ["HTML", "RSS", "SitemapIndex", "SitemapPages", "SitemapJobs", "SitemapYojana", "SitemapEducation" , "LatestJobsJSON", "SchemesJSON", "OfficialLinksJSON", "NotifJSON", "socialmediajson", "postsnumber", "LatestPostsJSON", "SocialUpdateJSON", "ChannelJSON", "toplistlinks"]
+   home = ["HTML", "RSS", "JSON", "SitemapIndex", "SitemapPages", "SitemapJobs", "SitemapYojana", "SitemapEducation" , "LatestJobsJSON", "SchemesJSON", "OfficialLinksJSON", "NotifJSON", "socialmediajson", "postsnumber", "LatestPostsJSON", "SocialUpdateJSON", "ChannelJSON", "toplistlinks"]
   section = ["HTML", "RSS"]
   taxonomy = ["HTML", "RSS"]
   term = ["HTML", "RSS"]
