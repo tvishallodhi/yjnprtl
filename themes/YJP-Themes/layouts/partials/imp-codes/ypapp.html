@@ -1,0 +1,282 @@
+<div id="ypSmartApp">
+  <div class="ypAppIcon">
+    <img src="https://www.yojnaportal.com/favicon.ico"
+         alt="YOJNA PORTAL"
+         onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <span>YP</span>
+  </div>
+
+  <div class="ypAppInfo">
+    <strong>YOJNA PORTAL</strong>
+    <small>Jobs, Schemes & Education Updates</small>
+    <div class="ypAppTag">FREE ANDROID APP</div>
+  </div>
+
+  <button id="ypInstallBtn">INSTALL</button>
+  <button id="ypCloseBtn" aria-label="Close">×</button>
+</div>
+
+<div id="ypUndo">
+  <span>App banner closed</span>
+  <button id="ypUndoBtn">UNDO</button>
+</div>
+
+<style>
+#ypSmartApp,#ypUndo,
+#ypSmartApp *,#ypUndo * {
+  box-sizing:border-box;
+  font-family:system-ui,-apple-system,sans-serif;
+}
+
+#ypSmartApp {
+  display:none;
+  position:fixed;
+  bottom:0;left:0;right:0;
+  z-index:99999;
+  align-items:center;
+  gap:11px;
+  padding:12px 13px;
+  padding-bottom:calc(12px + env(safe-area-inset-bottom));
+  background:#fff;
+  color:#172033;
+  border-top:1px solid #e8edf4;
+  box-shadow:0 -5px 24px rgba(0,0,0,.10);
+}
+
+.ypAppIcon {
+  width:47px;height:47px;
+  flex:0 0 47px;
+  overflow:hidden;
+  border-radius:13px;
+  background:#eff6ff;
+  display:grid;
+  place-items:center;
+}
+
+.ypAppIcon img {
+  width:100%;height:100%;
+  object-fit:cover;
+}
+
+.ypAppIcon span {
+  display:none;
+  color:#2563eb;
+  font-weight:900;
+  font-size:17px;
+}
+
+.ypAppInfo {
+  flex:1;
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+  gap:3px;
+}
+
+.ypAppInfo strong {
+  font-size:15px;
+  font-weight:850;
+  letter-spacing:-.3px;
+  white-space:nowrap;
+}
+
+.ypAppInfo small {
+  font-size:10.5px;
+  color:#64748b;
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+}
+
+.ypAppTag {
+  color:#15803d;
+  font-size:9px;
+  font-weight:800;
+  letter-spacing:.5px;
+}
+
+#ypInstallBtn {
+  border:0;
+  border-radius:9px;
+  background:linear-gradient(135deg,#2878f5,#1554d1);
+  color:#fff;
+  padding:11px 16px;
+  font-size:12px;
+  font-weight:850;
+  white-space:nowrap;
+  cursor:pointer;
+  box-shadow:0 3px 9px #2563eb35;
+}
+
+#ypInstallBtn.installed {
+  background:linear-gradient(135deg,#16a34a,#15803d);
+}
+
+#ypCloseBtn {
+  border:0;
+  width:29px;height:29px;
+  flex:0 0 29px;
+  border-radius:50%;
+  background:#f1f5f9;
+  color:#64748b;
+  font-size:21px;
+  line-height:1;
+  cursor:pointer;
+}
+
+#ypCloseBtn.armed {
+  background:#fee2e2;
+  color:#dc2626;
+  font-size:10px;
+  font-weight:800;
+}
+
+#ypUndo {
+  display:none;
+  position:fixed;
+  z-index:100000;
+  bottom:12px;
+  left:12px;right:12px;
+  max-width:440px;
+  margin:auto;
+  align-items:center;
+  justify-content:space-between;
+  padding:12px 15px;
+  border-radius:12px;
+  background:#172033;
+  color:white;
+  font-size:13px;
+  box-shadow:0 5px 20px #0003;
+}
+
+#ypUndo button {
+  border:0;
+  border-radius:7px;
+  padding:7px 13px;
+  background:#2563eb;
+  color:white;
+  font-weight:800;
+  cursor:pointer;
+}
+
+@media(max-width:360px) {
+  #ypSmartApp {gap:8px;padding-left:9px;padding-right:9px}
+  .ypAppIcon {width:40px;height:40px;flex-basis:40px}
+  .ypAppInfo strong {font-size:13px}
+  .ypAppInfo small {font-size:9px}
+  #ypInstallBtn {padding:10px 11px;font-size:11px}
+}
+</style>
+
+<script>
+(() => {
+  const banner = document.getElementById('ypSmartApp');
+  const install = document.getElementById('ypInstallBtn');
+  const close = document.getElementById('ypCloseBtn');
+  const undo = document.getElementById('ypUndo');
+  const undoBtn = document.getElementById('ypUndoBtn');
+
+  if (!banner || !install || !close || !undo) return;
+
+  const pkg = 'com.yojnaportal.app';
+  const store = `https://play.google.com/store/apps/details?id=${pkg}`;
+  const dismissed = 'yp_app_banner_dismissed';
+  const installedKey = 'yp_app_installed_hint';
+
+  const url = new URL(location.href);
+
+  const isAndroid = /Android/i.test(navigator.userAgent);
+  const insideApp =
+    location.hostname === 'appassets.androidplatform.net' ||
+    url.searchParams.get('in_app') === '1' ||
+    document.referrer.startsWith('android-app://') ||
+    /YojnaPortalApp|com\.yojnaportal\.app/i.test(navigator.userAgent);
+
+  if (!isAndroid || insideApp) return;
+
+  try {
+    if (sessionStorage.getItem(dismissed) === '1') return;
+  } catch(e) {}
+
+  let isInstalled = false;
+  let closeTimer, undoTimer;
+
+  function setInstalled(value) {
+    isInstalled = value;
+    install.textContent = value ? 'OPEN APP' : 'INSTALL';
+    install.classList.toggle('installed',value);
+  }
+
+  function showBanner() {
+    banner.style.display = 'flex';
+    undo.style.display = 'none';
+    document.body.style.paddingBottom = '85px';
+  }
+
+  function removeBanner() {
+    banner.style.display = 'none';
+    document.body.style.paddingBottom = '';
+    undo.style.display = 'flex';
+
+    undoTimer = setTimeout(() => {
+      try { sessionStorage.setItem(dismissed,'1'); } catch(e) {}
+      banner.remove();
+      undo.remove();
+    },5000);
+  }
+
+  setInstalled(url.searchParams.get('app_installed') === '1');
+
+  if(url.searchParams.get('app_installed') === '1') {
+    try { localStorage.setItem(installedKey,'1'); } catch(e) {}
+  } else {
+    try {
+      setInstalled(localStorage.getItem(installedKey) === '1');
+    } catch(e) {}
+  }
+
+  if('getInstalledRelatedApps' in navigator) {
+    navigator.getInstalledRelatedApps()
+      .then(apps => {
+        if(apps.some(app => app.id === pkg)) {
+          setInstalled(true);
+          try { localStorage.setItem(installedKey,'1'); } catch(e) {}
+        }
+      }).catch(() => {});
+  }
+
+  close.addEventListener('click',() => {
+    if(!close.classList.contains('armed')) {
+      close.classList.add('armed');
+      close.textContent = 'SURE?';
+      closeTimer = setTimeout(() => {
+        close.classList.remove('armed');
+        close.textContent = '×';
+      },2500);
+    } else {
+      clearTimeout(closeTimer);
+      close.classList.remove('armed');
+      close.textContent = '×';
+      removeBanner();
+    }
+  });
+
+  undoBtn.addEventListener('click',() => {
+    clearTimeout(undoTimer);
+    showBanner();
+  });
+
+  install.addEventListener('click',() => {
+    const fallback = encodeURIComponent(store);
+    const target = location.host + location.pathname + location.search;
+
+    location.href =
+      `intent://${target}#Intent;` +
+      `scheme=${location.protocol.replace(':','')};` +
+      `package=${pkg};` +
+      `S.browser_fallback_url=${fallback};end`;
+  });
+
+  showBanner();
+})();
+</script>
