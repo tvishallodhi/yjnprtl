@@ -225,6 +225,8 @@
 }
 
 @media (max-width: 600px) {
+    .nav-bar-strip {
+    position: absolute; }
 
     .nav-hamburger-btn {
         width: 44px;

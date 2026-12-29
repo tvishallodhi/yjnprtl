@@ -693,6 +693,11 @@
 
 /* Mobile Responsive Screen */
 @media (max-width: 640px) {
+
+  .sticky-anchor {
+    position: absolute !important; 
+}
+
   .yp-table .yp-label {
     width: 40%;
     min-width: 130px;

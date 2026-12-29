@@ -169,6 +169,7 @@
 }
 
 @media (max-width: 768px) {
+  
 
     .header-container {
         padding: 0 12px;
@@ -184,6 +185,10 @@
     }
 }
 
+@media (max-width: 600px) {
+  .primary-header {
+    position: absolute; }
+  }
 /*===================header icon effect ===============================================*/
 /* ==========================================================================
    Dark Mode Icons (Grouped & Deduplicated)
