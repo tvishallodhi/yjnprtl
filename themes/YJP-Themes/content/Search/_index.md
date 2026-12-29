@@ -5,6 +5,6 @@ icon: '🔎'
 url: "search"
 aliases: "/keyword/"
 type: 'pages'
-
+robots : 'noindex'
 layout: 'google-search'
 ---

@@ -38,7 +38,12 @@
 <!-- iOS Safari Status Bar Dark Blend -->
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+{{- $robotsParam := lower (strings.TrimSpace (or .Params.robots "")) -}}
+{{- if or (eq $robotsParam "noindex") .Params.noindex -}}
+<meta name="robots" content="noindex, nofollow">
+{{- else -}}
 <meta name="robots" content="index, follow">
+{{- end -}}
 
 {{/* Language */}}
 <meta http-equiv="content-language" content="{{ .Site.Language.Lang }}">

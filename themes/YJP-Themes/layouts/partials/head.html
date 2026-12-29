@@ -71,7 +71,12 @@
 {{/* Basic Site Meta */}}
 <meta name="application-name" content="{{ .Site.Title }}">
 <meta name="theme-color" content="#0084ff">
+{{- $robotsParam := lower (strings.TrimSpace (or .Params.robots "")) -}}
+{{- if or (eq $robotsParam "noindex") .Params.noindex -}}
+<meta name="robots" content="noindex, nofollow">
+{{- else -}}
 <meta name="robots" content="index, follow">
+{{- end -}}
 
 {{/* Language */}}
 <meta http-equiv="content-language" content="{{ .Site.Language.Lang }}">
