@@ -1,60 +1,64 @@
 <section class="section-block">
-  <h2>🎓{{ partial "farmate/keywords.html" (dict "Page" $ "index" 1) }} - Vacancy &amp; Qualification Details</h2>
+  <h2>🎓 {{ partial "farmate/keywords.html" (dict "Page" $ "index" 1) }} - Vacancy &amp; Qualification Details</h2>
 
-  <div class="table-scroll">
-    <table>
-      <thead>
-        <tr>
-          <th>Post Name</th>
-          <th>Total Posts</th>
-          <th>Eligibility Criteria</th>
-        </tr>
-      </thead>
+  {{ $totalPosts := 0 }}
+  <div class="vacancy-table-wrapper">
+    
+    {{/* Desktop Only Header */}}
+    <div class="vt-header">
+      <div class="vt-col-post">Post Name</div>
+      <div class="vt-col-count">Total Posts</div>
+      <div class="vt-col-elig">Eligibility Criteria</div>
+    </div>
 
-      <tbody>
-        {{ $totalPosts := 0 }}
+    {{/* Rows / Groups */}}
+    <div class="vt-body">
+      {{ range .Params.postswise }}
+        <div class="vt-group">
+          
+          {{/* Left Side: Posts List */}}
+          <div class="vt-posts-list">
+            {{ range .posts }}
+              {{ $count := cast.ToInt .total }}
+              {{ $totalPosts = add $totalPosts $count }}
 
-        {{ range .Params.postswise }}
-          {{ $groupRows := len .posts }}
-          {{ $eligibility := .eligibility }}
-          {{ $qualification := .qualification }}
+              <div class="vt-post-row">
+                <div class="vt-post-name">{{ .name }}</div>
+                <div class="vt-post-count">
+                  {{ .total }} <span class="mobile-only-text">Posts</span>
+                </div>
+              </div>
+            {{ end }}
+          </div>
 
-          {{ range $index, $post := .posts }}
-            {{ $count := cast.ToInt $post.total }}
-            {{ $totalPosts = add $totalPosts $count }}
+          {{/* Right Side: Merged Eligibility (Desktop) / Card Bottom (Mobile) */}}
+          <div class="vt-eligibility">
+            <div class="mobile-elig-title">Eligibility Criteria</div>
+            
+            {{ with .eligibility }}
+              <p class="vt-elig-text">{{ . | safeHTML }}</p>
+            {{ end }}
 
-            <tr>
-              <td><strong>{{ $post.name }}</strong></td>
-              <td><strong>{{ $post.total }}</strong></td>
+            {{ with .qualification }}
+              <ul class="clean-list">
+                {{ range . }}
+                  <li>{{ . | safeHTML }}</li>
+                {{ end }}
+              </ul>
+            {{ end }}
+          </div>
 
-              {{/* Pehli row me rowspan lagana hai baaki rows me skip karna hai */}}
-              {{ if eq $index 0 }}
-                <td rowspan="{{ $groupRows }}" class="merged-cell">
-                  {{ with $eligibility }}
-                    <p>{{ . | safeHTML }}</p>
-                  {{ end }}
+        </div>
+      {{ end }}
+    </div>
 
-                  {{ with $qualification }}
-                    <ul class="clean-list">
-                      {{ range . }}
-                        <li>{{ . | safeHTML }}</li>
-                      {{ end }}
-                    </ul>
-                  {{ end }}
-                </td>
-              {{ end }}
-            </tr>
-          {{ end }}
-        {{ end }}
-      </tbody>
+    {{/* Footer: Total Row */}}
+    <div class="vt-footer">
+      <div class="vt-col-post">Total Vacancies</div>
+      <div class="vt-col-count vt-total-badge">{{ $totalPosts }}</div>
+      <div class="vt-col-elig">All Posts</div>
+    </div>
 
-      <tfoot>
-        <tr class="total-row">
-          <td><strong>Total</strong></td>
-          <td><strong>{{ $totalPosts }}</strong></td>
-          <td><strong>All Posts</strong></td>
-        </tr>
-      </tfoot>
-    </table>
   </div>
 </section>
+

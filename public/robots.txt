@@ -1,12 +1,10 @@
 User-agent: *
 Allow: /
 
-# Internal search & query parameters
-Disallow: /*?*
-Disallow: /search/
+# Block JSON/feed files (optional, keep only if not needed for rendering)
 Disallow: /*.json$
 
-# Rendering assets
+# Allow rendering assets
 Allow: /*.js$
 Allow: /*.css$
 Allow: /*.png$
