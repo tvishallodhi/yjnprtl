@@ -267,41 +267,136 @@ qualification = [
 </style>
 
 <div class="district-table-wrapper">
-  <table class="yp-table">
-    <thead>
-      <tr>
-        <th>क्र.</th>
-        <th>जिला</th>
-        <th>आंगनवाड़ी कार्यकर्ता</th>
-        <th>आंगनवाड़ी सहायिका</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr><td>1</td><td>अलीराजपुर</td><td>16</td><td>33</td></tr>
-      <tr><td>2</td><td>इंदौर</td><td>13</td><td>52</td></tr>
-      <tr><td>3</td><td>खंडवा</td><td>21</td><td>36</td></tr>
-      <tr><td>4</td><td>खरगोन</td><td>25</td><td>50</td></tr>
-      <tr><td>5</td><td>झाबुआ</td><td>15</td><td>54</td></tr>
-      <tr><td>6</td><td>धार</td><td>30</td><td>116</td></tr>
-      <tr><td>7</td><td>बड़वानी</td><td>16</td><td>52</td></tr>
-      <tr><td>8</td><td>बुरहानपुर</td><td>9</td><td>21</td></tr>
-      <tr><td>9</td><td>आगर मालवा</td><td>6</td><td>17</td></tr>
-      <tr><td>10</td><td>उज्जैन</td><td>28</td><td>56</td></tr>
-      <tr><td>11</td><td>देवास</td><td>12</td><td>49</td></tr>
-      <tr><td>12</td><td>नीमच</td><td>5</td><td>16</td></tr>
-      <tr><td>13</td><td>मंदसौर</td><td>10</td><td>32</td></tr>
-      <tr><td>14</td><td>रतलाम</td><td>29</td><td>66</td></tr>
-      <tr><td>15</td><td>शाजापुर</td><td>10</td><td>28</td></tr>
-    </tbody>
-    <tfoot>
-      <tr class="total-row">
-        <td colspan="2">कुल (55 जिले)</td>
-        <td>868</td>
-        <td>2,257</td>
-      </tr>
-    </tfoot>
-  </table>
+  
+<style>
+.vacancy-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  margin: 15px 0;
+}
+.vacancy-table {
+  width: 100%;
+  min-width: 600px;
+  border-collapse: collapse;
+  font-size: 14px;
+  text-align: center;
+}
+.vacancy-table th {
+  background: #1769aa;
+  color: #fff;
+  padding: 11px 7px;
+  border: 1px solid #ccc;
+}
+.vacancy-table td {
+  padding: 8px 7px;
+  border: 1px solid #ccc;
+}
+.vacancy-table tbody tr:nth-child(even) {
+  background: #f4f7fb;
+}
+.vacancy-table .division {
+  background: #eaf2fb;
+  font-weight: 600;
+  color: #1769aa;
+}
+.vacancy-table .total-row {
+  background: #e1f3e5;
+  font-weight: bold;
+  color: #146c2e;
+}
+</style>
+
+<div class="vacancy-table-wrapper">
+<table class="yp-table">
+<thead>
+<tr>
+<th rowspan="2">क्र.सं.</th>
+<th rowspan="2">संभाग</th>
+<th rowspan="2">जिला</th>
+<th colspan="2">रिक्त पदों की संख्या</th>
+</tr>
+<tr>
+<th>आंगनवाड़ी कार्यकर्ता</th>
+<th>आंगनवाड़ी सहायिका</th>
+</tr>
+</thead>
+<tbody>
+
+<tr><td>1</td><td rowspan="8" class="division">इंदौर</td><td>अलीराजपुर</td><td>16</td><td>33</td></tr>
+<tr><td>2</td><td>इंदौर</td><td>13</td><td>52</td></tr>
+<tr><td>3</td><td>खंडवा</td><td>21</td><td>36</td></tr>
+<tr><td>4</td><td>खरगोन</td><td>25</td><td>50</td></tr>
+<tr><td>5</td><td>झाबुआ</td><td>15</td><td>54</td></tr>
+<tr><td>6</td><td>धार</td><td>30</td><td>116</td></tr>
+<tr><td>7</td><td>बड़वानी</td><td>16</td><td>52</td></tr>
+<tr><td>8</td><td>बुरहानपुर</td><td>09</td><td>21</td></tr>
+
+<tr><td>9</td><td rowspan="7" class="division">उज्जैन</td><td>आगर मालवा</td><td>06</td><td>17</td></tr>
+<tr><td>10</td><td>उज्जैन</td><td>28</td><td>56</td></tr>
+<tr><td>11</td><td>देवास</td><td>12</td><td>49</td></tr>
+<tr><td>12</td><td>नीमच</td><td>05</td><td>16</td></tr>
+<tr><td>13</td><td>मंदसौर</td><td>10</td><td>32</td></tr>
+<tr><td>14</td><td>रतलाम</td><td>29</td><td>66</td></tr>
+<tr><td>15</td><td>शाजापुर</td><td>10</td><td>28</td></tr>
+
+<tr><td>16</td><td rowspan="6" class="division">ग्वालियर</td><td>अशोकनगर</td><td>09</td><td>29</td></tr>
+<tr><td>17</td><td>गुना</td><td>17</td><td>33</td></tr>
+<tr><td>18</td><td>ग्वालियर</td><td>16</td><td>31</td></tr>
+<tr><td>19</td><td>दतिया</td><td>11</td><td>15</td></tr>
+<tr><td>20</td><td>शिवपुरी</td><td>34</td><td>63</td></tr>
+<tr><td>21</td><td>भिण्ड</td><td>24</td><td>43</td></tr>
+
+<tr><td>22</td><td rowspan="3" class="division">चंबल</td><td>मुरैना</td><td>13</td><td>41</td></tr>
+<tr><td>23</td><td>श्योपुर</td><td>19</td><td>40</td></tr>
+<tr><td>24</td><td>कटनी</td><td>16</td><td>49</td></tr>
+
+<tr><td>25</td><td rowspan="9" class="division">जबलपुर</td><td>छिंदवाड़ा</td><td>31</td><td>68</td></tr>
+<tr><td>26</td><td>जबलपुर</td><td>18</td><td>58</td></tr>
+<tr><td>27</td><td>डिंडोरी</td><td>21</td><td>46</td></tr>
+<tr><td>28</td><td>नरसिंहपुर</td><td>20</td><td>33</td></tr>
+<tr><td>29</td><td>पांढुर्णा</td><td>07</td><td>15</td></tr>
+<tr><td>30</td><td>बालाघाट</td><td>26</td><td>76</td></tr>
+<tr><td>31</td><td>मंडला</td><td>26</td><td>45</td></tr>
+<tr><td>32</td><td>सिवनी</td><td>27</td><td>46</td></tr>
+<tr><td>33</td><td>नर्मदापुरम</td><td>22</td><td>36</td></tr>
+
+<tr><td>34</td><td rowspan="2" class="division">नर्मदापुरम</td><td>बैतूल</td><td>26</td><td>53</td></tr>
+<tr><td>35</td><td>हरदा</td><td>13</td><td>29</td></tr>
+
+<tr><td>36</td><td rowspan="5" class="division">भोपाल</td><td>भोपाल</td><td>16</td><td>75</td></tr>
+<tr><td>37</td><td>राजगढ़</td><td>13</td><td>47</td></tr>
+<tr><td>38</td><td>रायसेन</td><td>16</td><td>51</td></tr>
+<tr><td>39</td><td>विदिशा</td><td>09</td><td>73</td></tr>
+<tr><td>40</td><td>सीहोर</td><td>13</td><td>49</td></tr>
+
+<tr><td>41</td><td rowspan="6" class="division">रीवा</td><td>मैहर</td><td>04</td><td>10</td></tr>
+<tr><td>42</td><td>मऊगंज</td><td>04</td><td>10</td></tr>
+<tr><td>43</td><td>रीवा</td><td>13</td><td>38</td></tr>
+<tr><td>44</td><td>सतना</td><td>15</td><td>29</td></tr>
+<tr><td>45</td><td>सिंगरौली</td><td>07</td><td>32</td></tr>
+<tr><td>46</td><td>सीधी</td><td>18</td><td>33</td></tr>
+
+<tr><td>47</td><td rowspan="3" class="division">शहडोल</td><td>अनूपपुर</td><td>08</td><td>22</td></tr>
+<tr><td>48</td><td>उमरिया</td><td>05</td><td>34</td></tr>
+<tr><td>49</td><td>शहडोल</td><td>07</td><td>34</td></tr>
+
+<tr><td>50</td><td rowspan="6" class="division">सागर</td><td>छतरपुर</td><td>12</td><td>33</td></tr>
+<tr><td>51</td><td>टीकमगढ़</td><td>07</td><td>23</td></tr>
+<tr><td>52</td><td>दमोह</td><td>13</td><td>39</td></tr>
+<tr><td>53</td><td>निवाड़ी</td><td>06</td><td>08</td></tr>
+<tr><td>54</td><td>पन्ना</td><td>11</td><td>14</td></tr>
+<tr><td>55</td><td>सागर</td><td>30</td><td>76</td></tr>
+
+<tr class="total-row">
+<td colspan="3">कुल</td>
+<td>868</td>
+<td>2,257</td>
+</tr>
+
+</tbody>
+</table>
 </div>
+
 </div>
 
 <div class="yp-table-wrapper"> 
