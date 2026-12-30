@@ -1,4 +1,217 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Yojana Portal</title><link>http://localhost:1313/</link><description>Recent content on Yojana Portal</description><generator>Hugo</generator><language>en</language><lastBuildDate>Mon, 28 Dec 2026 15:27:45 +0530</lastBuildDate><atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml"/><item><title>UPESSC UP Principal Inter Level Exam City Details 2026</title><link>http://localhost:1313/upessc-up-principal-inter-level-recruitment-2026/</link><pubDate>Mon, 28 Dec 2026 15:27:45 +0530</pubDate><guid>http://localhost:1313/upessc-up-principal-inter-level-recruitment-2026/</guid><description>&lt;div class="yp-table-wrapper"> &lt;/div></description></item><item><title>UPESSC UP Headmaster Exam City Details 2026</title><link>http://localhost:1313/upessc-up-headmaster-recruitment-2026/</link><pubDate>Mon, 28 Dec 2026 15:25:06 +0530</pubDate><guid>http://localhost:1313/upessc-up-headmaster-recruitment-2026/</guid><description>&lt;div class="yp-table-wrapper"> &lt;/div></description></item><item><title>RRB Group D CEN 10/2026 Online Form 2027</title><link>http://localhost:1313/rrb-group-d-recruitment-2027/</link><pubDate>Mon, 28 Dec 2026 14:52:19 +0530</pubDate><guid>http://localhost:1313/rrb-group-d-recruitment-2027/</guid><description>&lt;div class="yp-table-wrapper"> 
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Yojana Portal</title><link>http://localhost:1313/</link><description>Recent content on Yojana Portal</description><generator>Hugo</generator><language>en</language><lastBuildDate>Wed, 30 Dec 2026 09:16:13 +0530</lastBuildDate><atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml"/><item><title>MP Anganwadi Bharti 2027</title><link>http://localhost:1313/mp-anganwadi-bharti-2027/</link><pubDate>Wed, 30 Dec 2026 09:16:13 +0530</pubDate><guid>http://localhost:1313/mp-anganwadi-bharti-2027/</guid><description>&lt;div class="yp-table-wrapper"> 
+ &lt;style>
+.district-table-wrapper {
+ width: 100%;
+ overflow-x: auto;
+ margin: 20px 0;
+ border-radius: 8px;
+ border: 1px solid #ddd;
+}
+
+.district-table {
+ width: 100%;
+ min-width: 420px;
+ border-collapse: collapse;
+ font-size: 15px;
+ text-align: center;
+ background: #fff;
+}
+
+.district-table th {
+ background: #1769aa;
+ color: #fff;
+ padding: 12px 10px;
+ border: 1px solid #ddd;
+ white-space: nowrap;
+}
+
+.district-table td {
+ padding: 10px;
+ border: 1px solid #ddd;
+ color: #333;
+}
+
+.district-table tbody tr:nth-child(even) {
+ background: #f3f7fb;
+}
+
+.district-table tbody tr:hover {
+ background: #e8f2ff;
+}
+
+.district-table .total-row {
+ background: #e1f3e5 !important;
+ font-weight: bold;
+ color: #146c2e;
+}
+
+@media (max-width: 600px) {
+ .district-table {
+ font-size: 14px;
+ }
+
+ .district-table th,
+ .district-table td {
+ padding: 9px 7px;
+ }
+}
+&lt;/style>
+
+&lt;div class="district-table-wrapper">
+ &lt;table class="yp-table">
+ &lt;thead>
+ &lt;tr>
+ &lt;th>क्र.&lt;/th>
+ &lt;th>जिला&lt;/th>
+ &lt;th>आंगनवाड़ी कार्यकर्ता&lt;/th>
+ &lt;th>आंगनवाड़ी सहायिका&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>&lt;td>1&lt;/td>&lt;td>अलीराजपुर&lt;/td>&lt;td>16&lt;/td>&lt;td>33&lt;/td>&lt;/tr>
+ &lt;tr>&lt;td>2&lt;/td>&lt;td>इंदौर&lt;/td>&lt;td>13&lt;/td>&lt;td>52&lt;/td>&lt;/tr>
+ &lt;tr>&lt;td>3&lt;/td>&lt;td>खंडवा&lt;/td>&lt;td>21&lt;/td>&lt;td>36&lt;/td>&lt;/tr>
+ &lt;tr>&lt;td>4&lt;/td>&lt;td>खरगोन&lt;/td>&lt;td>25&lt;/td>&lt;td>50&lt;/td>&lt;/tr>
+ &lt;tr>&lt;td>5&lt;/td>&lt;td>झाबुआ&lt;/td>&lt;td>15&lt;/td>&lt;td>54&lt;/td>&lt;/tr>
+ &lt;tr>&lt;td>6&lt;/td>&lt;td>धार&lt;/td>&lt;td>30&lt;/td>&lt;td>116&lt;/td>&lt;/tr>
+ &lt;tr>&lt;td>7&lt;/td>&lt;td>बड़वानी&lt;/td>&lt;td>16&lt;/td>&lt;td>52&lt;/td>&lt;/tr>
+ &lt;tr>&lt;td>8&lt;/td>&lt;td>बुरहानपुर&lt;/td>&lt;td>9&lt;/td>&lt;td>21&lt;/td>&lt;/tr>
+ &lt;tr>&lt;td>9&lt;/td>&lt;td>आगर मालवा&lt;/td>&lt;td>6&lt;/td>&lt;td>17&lt;/td>&lt;/tr>
+ &lt;tr>&lt;td>10&lt;/td>&lt;td>उज्जैन&lt;/td>&lt;td>28&lt;/td>&lt;td>56&lt;/td>&lt;/tr>
+ &lt;tr>&lt;td>11&lt;/td>&lt;td>देवास&lt;/td>&lt;td>12&lt;/td>&lt;td>49&lt;/td>&lt;/tr>
+ &lt;tr>&lt;td>12&lt;/td>&lt;td>नीमच&lt;/td>&lt;td>5&lt;/td>&lt;td>16&lt;/td>&lt;/tr>
+ &lt;tr>&lt;td>13&lt;/td>&lt;td>मंदसौर&lt;/td>&lt;td>10&lt;/td>&lt;td>32&lt;/td>&lt;/tr>
+ &lt;tr>&lt;td>14&lt;/td>&lt;td>रतलाम&lt;/td>&lt;td>29&lt;/td>&lt;td>66&lt;/td>&lt;/tr>
+ &lt;tr>&lt;td>15&lt;/td>&lt;td>शाजापुर&lt;/td>&lt;td>10&lt;/td>&lt;td>28&lt;/td>&lt;/tr>
+ &lt;/tbody>
+ &lt;tfoot>
+ &lt;tr class="total-row">
+ &lt;td colspan="2">कुल (55 जिले)&lt;/td>
+ &lt;td>868&lt;/td>
+ &lt;td>2,257&lt;/td>
+ &lt;/tr>
+ &lt;/tfoot>
+ &lt;/table>
+&lt;/div>
+&lt;/div>
+
+&lt;div class="yp-table-wrapper"> 
+
+&lt;div class="table-responsive">
+&lt;table class="yp-table">
+&lt;thead>
+&lt;tr>
+&lt;th>Sr. No.&lt;/th>
+&lt;th>Merit List Criteria&lt;/th>
+&lt;th>Anganwadi Worker&lt;/th>
+&lt;th>Anganwadi Helper&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>1&lt;/td>
+&lt;td>Female Candidate Belonging to SC / ST Category&lt;/td>
+&lt;td>5 Marks&lt;/td>
+&lt;td>5 Marks&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>2&lt;/td>
+&lt;td>Female Candidate from a Below Poverty Line (BPL) Family&lt;/td>
+&lt;td>5 Marks&lt;/td>
+&lt;td>5 Marks&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>3&lt;/td>
+&lt;td>Widow / Abandoned / Divorced / Unmarried Female Candidate Above 30 Years of Age&lt;/td>
+&lt;td>5 Marks&lt;/td>
+&lt;td>5 Marks&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>4&lt;/td>
+&lt;td>Relevant Work Experience as Anganwadi Helper / Former Mini Anganwadi Worker / ASHA Worker / USHA Worker / Anganwadi Worker (Minimum 5 Years)&lt;/td>
+&lt;td>10 Marks&lt;/td>
+&lt;td>—&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>5&lt;/td>
+&lt;td>Higher Secondary (Class 12th) Qualification&lt;/td>
+&lt;td>40% Marks = 25 Marks; Every Additional 2% = 1 Mark&lt;/td>
+&lt;td>40% Marks = 35 Marks; Every Additional 2% = 1 Mark&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>6&lt;/td>
+&lt;td>Higher Educational Qualification (Graduation or Above)&lt;/td>
+&lt;td>10 Marks&lt;/td>
+&lt;td>10 Marks&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>7&lt;/td>
+&lt;td>Bonus Marks for Eligible Dependent Daughter of a Deceased Anganwadi Worker / Helper / Former Mini Anganwadi Worker&lt;/td>
+&lt;td>10 Marks&lt;/td>
+&lt;td>10 Marks&lt;/td>
+&lt;/tr>
+&lt;tr class="total-row">
+&lt;td colspan="2">Total Maximum Marks&lt;/td>
+&lt;td>100 Marks&lt;/td>
+&lt;td>100 Marks&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;/div>
+
+&lt;style>
+.table-responsive {
+ width: 100%;
+ overflow-x: auto;
+ margin: 15px 0;
+}
+
+.merit-table {
+ width: 100%;
+ min-width: 650px;
+ border-collapse: collapse;
+ font-size: 14px;
+ line-height: 1.6;
+}
+
+.merit-table th {
+ background: #1769aa;
+ color: #fff;
+ padding: 12px 9px;
+ border: 1px solid #ddd;
+ text-align: center;
+}
+
+.merit-table td {
+ padding: 11px 10px;
+ border: 1px solid #ddd;
+ vertical-align: middle;
+}
+
+.merit-table td:first-child,
+.merit-table td:nth-child(3),
+.merit-table td:nth-child(4) {
+ text-align: center;
+}
+
+.merit-table tbody tr:nth-child(even) {
+ background: #f4f7fb;
+}
+
+.merit-table .total-row {
+ background: #e2f3e5;
+ font-weight: bold;
+ text-align: center;
+}
+
+@media(max-width:600px) {
+ .merit-table {
+ font-size: 13px;
+ }
+}
+&lt;/style>
+
+&lt;/div></description></item><item><title>UPESSC UP Principal Inter Level Exam City Details 2026</title><link>http://localhost:1313/upessc-up-principal-inter-level-recruitment-2026/</link><pubDate>Mon, 28 Dec 2026 15:27:45 +0530</pubDate><guid>http://localhost:1313/upessc-up-principal-inter-level-recruitment-2026/</guid><description>&lt;div class="yp-table-wrapper"> &lt;/div></description></item><item><title>UPESSC UP Headmaster Exam City Details 2026</title><link>http://localhost:1313/upessc-up-headmaster-recruitment-2026/</link><pubDate>Mon, 28 Dec 2026 15:25:06 +0530</pubDate><guid>http://localhost:1313/upessc-up-headmaster-recruitment-2026/</guid><description>&lt;div class="yp-table-wrapper"> &lt;/div></description></item><item><title>RRB Group D CEN 10/2026 Online Form 2027</title><link>http://localhost:1313/rrb-group-d-recruitment-2027/</link><pubDate>Mon, 28 Dec 2026 14:52:19 +0530</pubDate><guid>http://localhost:1313/rrb-group-d-recruitment-2027/</guid><description>&lt;div class="yp-table-wrapper"> 
  &lt;div class="table-responsive">
  &lt;table class="yp-table">
  &lt;thead class="table-dark">
