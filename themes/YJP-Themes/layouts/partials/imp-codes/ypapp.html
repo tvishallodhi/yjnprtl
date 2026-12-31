@@ -1,5 +1,4 @@
 <!-- YOJNA PORTAL INSTALL APP BANNER -->
-
 <div id="ypSmartApp" style="display:none" role="region" aria-label="Install Yojna Portal App">
   <div class="ypAppIcon" aria-hidden="true">
     <svg width="26" height="26" viewBox="0 0 24 24">
@@ -31,144 +30,46 @@
   box-sizing: border-box;
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
-
 #ypSmartApp {
-  display: none;
-  position: fixed;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  z-index: 99999;
-  align-items: center;
-  gap: 11px;
-  padding: 12px 13px;
+  display: none; position: fixed; bottom: 0; left: 0; right: 0; z-index: 99999;
+  align-items: center; gap: 11px; padding: 12px 13px;
   padding-bottom: calc(12px + env(safe-area-inset-bottom, 0px));
-  background: #fff;
-  color: #172033;
-  border-top: 1px solid #e8edf4;
+  background: #fff; color: #172033; border-top: 1px solid #e8edf4;
   box-shadow: 0 -5px 24px rgba(0, 0, 0, .10);
 }
-
 .ypAppIcon {
-  width: 47px;
-  height: 47px;
-  flex: 0 0 47px;
-  overflow: hidden;
-  border-radius: 13px;
-  background: #f0fdf4;
-  border: 1px solid #dcfce7;
-  display: grid;
-  place-items: center;
+  width: 47px; height: 47px; flex: 0 0 47px; overflow: hidden; border-radius: 13px;
+  background: #f0fdf4; border: 1px solid #dcfce7; display: grid; place-items: center;
 }
-
-.ypAppInfo {
-  flex: 1;
-  min-width: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 3px;
-}
-
-.ypAppInfo strong {
-  font-size: 15px;
-  font-weight: 800;
-  letter-spacing: -.3px;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
-.ypAppInfo small {
-  font-size: 10.5px;
-  color: #64748b;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
-.ypAppTag {
-  color: #15803d;
-  font-size: 9px;
-  font-weight: 800;
-  letter-spacing: .5px;
-}
-
+.ypAppInfo { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.ypAppInfo strong { font-size: 15px; font-weight: 800; letter-spacing: -.3px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ypAppInfo small { font-size: 10.5px; color: #64748b; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ypAppTag { color: #15803d; font-size: 9px; font-weight: 800; letter-spacing: .5px; }
 #ypInstallBtn {
-  border: 0;
-  border-radius: 9px;
-  background: linear-gradient(135deg, #2878f5, #1554d1);
-  color: #fff;
-  padding: 11px 16px;
-  font-size: 12px;
-  font-weight: 800;
-  white-space: nowrap;
-  flex: 0 0 auto;
-  cursor: pointer;
+  border: 0; border-radius: 9px; background: linear-gradient(135deg, #2878f5, #1554d1);
+  color: #fff; padding: 11px 16px; font-size: 12px; font-weight: 800; white-space: nowrap; flex: 0 0 auto; cursor: pointer;
 }
-
 #ypCloseBtn {
-  border: 0;
-  width: 29px;
-  height: 29px;
-  flex: 0 0 29px;
-  border-radius: 50%;
-  background: #f1f5f9;
-  color: #64748b;
-  font-size: 21px;
-  font-weight: 700;
-  line-height: 1;
-  cursor: pointer;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  white-space: nowrap;
+  border: 0; width: 29px; height: 29px; flex: 0 0 29px; border-radius: 50%;
+  background: #f1f5f9; color: #64748b; font-size: 21px; font-weight: 700; line-height: 1;
+  cursor: pointer; display: inline-flex; align-items: center; justify-content: center; white-space: nowrap;
   transition: background-color .15s ease, color .15s ease;
 }
-
 #ypCloseBtn.armed {
-  width: auto;
-  padding: 0 10px;
-  border-radius: 999px;
-  background: #fee2e2;
-  color: #dc2626;
-  font-size: 10px;
-  font-weight: 800;
-  letter-spacing: .02em;
+  width: auto; padding: 0 10px; border-radius: 999px; background: #fee2e2; color: #dc2626;
+  font-size: 10px; font-weight: 800; letter-spacing: .02em;
 }
-
 #ypUndo {
-  display: none;
-  position: fixed;
-  z-index: 100000;
-  bottom: calc(12px + env(safe-area-inset-bottom, 0px));
-  left: 12px;
-  right: 12px;
-  max-width: 440px;
-  margin: auto;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  padding: 12px 15px;
-  border-radius: 12px;
-  background: #172033;
-  color: #fff;
-  font-size: 13px;
-  font-weight: 600;
-  box-shadow: 0 5px 20px rgba(0, 0, 0, .22);
+  display: none; position: fixed; z-index: 100000;
+  bottom: calc(12px + env(safe-area-inset-bottom, 0px)); left: 12px; right: 12px;
+  max-width: 440px; margin: auto; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 12px 15px; border-radius: 12px; background: #172033; color: #fff;
+  font-size: 13px; font-weight: 600; box-shadow: 0 5px 20px rgba(0, 0, 0, .22);
 }
-
 #ypUndo button {
-  border: 0;
-  border-radius: 7px;
-  padding: 7px 13px;
-  background: #2563eb;
-  color: #fff;
-  font-weight: 800;
-  font-size: 12px;
-  cursor: pointer;
-  flex: 0 0 auto;
+  border: 0; border-radius: 7px; padding: 7px 13px; background: #2563eb;
+  color: #fff; font-weight: 800; font-size: 12px; cursor: pointer; flex: 0 0 auto;
 }
-
 @media (max-width: 360px) {
   #ypSmartApp { gap: 8px; padding-left: 9px; padding-right: 9px; }
   .ypAppIcon { width: 40px; height: 40px; flex-basis: 40px; }
@@ -186,143 +87,126 @@
   const undo = document.getElementById('ypUndo');
   const undoText = document.getElementById('ypUndoText');
   const undoBtn = document.getElementById('ypUndoBtn');
-
   if (!banner || !install || !close || !undo || !undoBtn) return;
 
   const pkg = 'com.yojnaportal.app';
   const store = `https://play.google.com/store/apps/details?id=${pkg}`;
   const dismissedKey = 'yp_app_banner_dismissed';
   const installedKey = 'yp_app_installed_hint';
+  const cookieFlag = 'yp_app_installed=1';
   const url = new URL(location.href);
 
   const isAndroid = /Android/i.test(navigator.userAgent);
+  const ref = document.referrer || '';
   const insideApp =
     location.hostname === 'appassets.androidplatform.net' ||
     url.searchParams.get('in_app') === '1' ||
-    document.referrer.startsWith('android-app://') ||
-    /YojnaPortalApp|com\.yojnaportal\.app/i.test(navigator.userAgent);
+    url.searchParams.get('from_app') === '1' ||
+    ref.startsWith('android-app://') ||
+    /YojnaPortalApp|com\.yojnaportal\.app|;\s*wv\)/i.test(navigator.userAgent);
 
   if (!isAndroid || insideApp) {
-    banner.remove();
-    undo.remove();
-    return;
+    banner.remove(); undo.remove(); return;
   }
 
-  try {
-    if (sessionStorage.getItem(dismissedKey) === '1') {
-      banner.remove();
-      undo.remove();
-      return;
-    }
-  } catch (e) {}
+  function setInstalledHint() {
+    try { localStorage.setItem(installedKey, '1'); } catch (e) {}
+    const isYpDomain = /(^|\.)yojnaportal\.com$/i.test(location.hostname);
+    document.cookie = `${cookieFlag}; Max-Age=31536000; Path=/; SameSite=Lax` + (isYpDomain ? '; Domain=.yojnaportal.com' : '');
+  }
+
+  function hasInstalledHint() {
+    try { if (localStorage.getItem(installedKey) === '1') return true; } catch (e) {}
+    return document.cookie.split(';').some(c => c.trim() === cookieFlag);
+  }
+
+  if (url.searchParams.get('app_installed') === '1') setInstalledHint();
 
   try {
-    if (url.searchParams.get('app_installed') === '1') {
-      localStorage.setItem(installedKey, '1');
-      banner.remove();
-      undo.remove();
-      return;
-    }
-    if (localStorage.getItem(installedKey) === '1') {
-      banner.remove();
-      undo.remove();
-      return;
+    if (sessionStorage.getItem(dismissedKey) === '1' || hasInstalledHint()) {
+      banner.remove(); undo.remove(); return;
     }
   } catch (e) {}
 
   const prevBodyPadding = document.body.style.paddingBottom;
-  let closeTimer = null;
-  let undoTimer = null;
-  let countdownTimer = null;
+  let closeTimer = null, undoTimer = null, countdownTimer = null;
 
   function clearUndoTimers() {
-    clearTimeout(undoTimer);
-    clearInterval(countdownTimer);
-    undoTimer = null;
-    countdownTimer = null;
+    clearTimeout(undoTimer); clearInterval(countdownTimer);
+    undoTimer = null; countdownTimer = null;
   }
-
+  function disarmClose() {
+    clearTimeout(closeTimer); closeTimer = null;
+    close.classList.remove('armed'); close.textContent = '×';
+    close.setAttribute('aria-label', 'Close banner');
+  }
   function removeAll() {
-    clearUndoTimers();
-    banner.remove();
-    undo.remove();
+    clearUndoTimers(); disarmClose();
+    banner.remove(); undo.remove();
     document.body.style.paddingBottom = prevBodyPadding;
   }
-
   function showBanner() {
-    clearUndoTimers();
-    undo.style.display = 'none';
-    banner.style.display = 'flex';
+    clearUndoTimers(); disarmClose();
+    undo.style.display = 'none'; banner.style.display = 'flex';
     document.body.style.paddingBottom = '86px';
   }
-
   function hideBanner() {
-    banner.style.display = 'none';
+    disarmClose(); banner.style.display = 'none';
     document.body.style.paddingBottom = '68px';
-
     let left = 5;
     if (undoText) undoText.textContent = `Banner closed (${left}s)`;
     undo.style.display = 'flex';
-
     clearUndoTimers();
-
     countdownTimer = setInterval(() => {
       left -= 1;
-      if (left > 0 && undoText) {
-        undoText.textContent = `Banner closed (${left}s)`;
-      }
+      if (left > 0 && undoText) undoText.textContent = `Banner closed (${left}s)`;
     }, 1000);
-
     undoTimer = setTimeout(() => {
-      try {
-        sessionStorage.setItem(dismissedKey, '1');
-      } catch (e) {}
+      try { sessionStorage.setItem(dismissedKey, '1'); } catch (e) {}
       removeAll();
     }, 5000);
   }
 
-  function disarmClose() {
-    clearTimeout(closeTimer);
-    closeTimer = null;
-    close.classList.remove('armed');
-    close.textContent = '×';
-    close.setAttribute('aria-label', 'Close banner');
-  }
-
   undoBtn.addEventListener('click', showBanner);
-
   close.addEventListener('click', () => {
     if (!close.classList.contains('armed')) {
-      close.classList.add('armed');
-      close.textContent = 'SURE?';
+      close.classList.add('armed'); close.textContent = 'SURE?';
       close.setAttribute('aria-label', 'Confirm close banner');
       clearTimeout(closeTimer);
       closeTimer = setTimeout(disarmClose, 2500);
     } else {
-      disarmClose();
       hideBanner();
     }
   });
 
   install.addEventListener('click', () => {
-    location.href = store;
+    setInstalledHint();
+    const fallback = encodeURIComponent(store);
+    const targetPath = encodeURIComponent(location.pathname + location.search);
+    const intentUrl = `intent://open?path=${targetPath}#Intent;scheme=yojnaportal;package=${pkg};S.browser_fallback_url=${fallback};end`;
+    location.href = intentUrl;
   });
 
-  if ('getInstalledRelatedApps' in navigator) {
-    navigator.getInstalledRelatedApps()
-      .then((apps) => {
-        if (Array.isArray(apps) && apps.some((app) => app.id === pkg)) {
-          try {
-            localStorage.setItem(installedKey, '1');
-          } catch (e) {}
-          removeAll();
-        } else {
-          showBanner();
-        }
-      })
-      .catch(showBanner);
+  const runCheck = () => {
+    if ('getInstalledRelatedApps' in navigator) {
+      navigator.getInstalledRelatedApps()
+        .then((apps) => {
+          if (Array.isArray(apps) && apps.some(app => app && app.id === pkg)) {
+            setInstalledHint(); removeAll();
+          } else {
+            showBanner();
+          }
+        })
+        .catch(showBanner);
+    } else {
+      showBanner();
+    }
+  };
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', runCheck, { once: true });
   } else {
-    showBanner();
+    runCheck();
   }
 })();
 </script>
