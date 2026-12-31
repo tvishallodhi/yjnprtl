@@ -58,41 +58,136 @@
 &lt;/style>
 
 &lt;div class="district-table-wrapper">
- &lt;table class="yp-table">
- &lt;thead>
- &lt;tr>
- &lt;th>क्र.&lt;/th>
- &lt;th>जिला&lt;/th>
- &lt;th>आंगनवाड़ी कार्यकर्ता&lt;/th>
- &lt;th>आंगनवाड़ी सहायिका&lt;/th>
- &lt;/tr>
- &lt;/thead>
- &lt;tbody>
- &lt;tr>&lt;td>1&lt;/td>&lt;td>अलीराजपुर&lt;/td>&lt;td>16&lt;/td>&lt;td>33&lt;/td>&lt;/tr>
- &lt;tr>&lt;td>2&lt;/td>&lt;td>इंदौर&lt;/td>&lt;td>13&lt;/td>&lt;td>52&lt;/td>&lt;/tr>
- &lt;tr>&lt;td>3&lt;/td>&lt;td>खंडवा&lt;/td>&lt;td>21&lt;/td>&lt;td>36&lt;/td>&lt;/tr>
- &lt;tr>&lt;td>4&lt;/td>&lt;td>खरगोन&lt;/td>&lt;td>25&lt;/td>&lt;td>50&lt;/td>&lt;/tr>
- &lt;tr>&lt;td>5&lt;/td>&lt;td>झाबुआ&lt;/td>&lt;td>15&lt;/td>&lt;td>54&lt;/td>&lt;/tr>
- &lt;tr>&lt;td>6&lt;/td>&lt;td>धार&lt;/td>&lt;td>30&lt;/td>&lt;td>116&lt;/td>&lt;/tr>
- &lt;tr>&lt;td>7&lt;/td>&lt;td>बड़वानी&lt;/td>&lt;td>16&lt;/td>&lt;td>52&lt;/td>&lt;/tr>
- &lt;tr>&lt;td>8&lt;/td>&lt;td>बुरहानपुर&lt;/td>&lt;td>9&lt;/td>&lt;td>21&lt;/td>&lt;/tr>
- &lt;tr>&lt;td>9&lt;/td>&lt;td>आगर मालवा&lt;/td>&lt;td>6&lt;/td>&lt;td>17&lt;/td>&lt;/tr>
- &lt;tr>&lt;td>10&lt;/td>&lt;td>उज्जैन&lt;/td>&lt;td>28&lt;/td>&lt;td>56&lt;/td>&lt;/tr>
- &lt;tr>&lt;td>11&lt;/td>&lt;td>देवास&lt;/td>&lt;td>12&lt;/td>&lt;td>49&lt;/td>&lt;/tr>
- &lt;tr>&lt;td>12&lt;/td>&lt;td>नीमच&lt;/td>&lt;td>5&lt;/td>&lt;td>16&lt;/td>&lt;/tr>
- &lt;tr>&lt;td>13&lt;/td>&lt;td>मंदसौर&lt;/td>&lt;td>10&lt;/td>&lt;td>32&lt;/td>&lt;/tr>
- &lt;tr>&lt;td>14&lt;/td>&lt;td>रतलाम&lt;/td>&lt;td>29&lt;/td>&lt;td>66&lt;/td>&lt;/tr>
- &lt;tr>&lt;td>15&lt;/td>&lt;td>शाजापुर&lt;/td>&lt;td>10&lt;/td>&lt;td>28&lt;/td>&lt;/tr>
- &lt;/tbody>
- &lt;tfoot>
- &lt;tr class="total-row">
- &lt;td colspan="2">कुल (55 जिले)&lt;/td>
- &lt;td>868&lt;/td>
- &lt;td>2,257&lt;/td>
- &lt;/tr>
- &lt;/tfoot>
- &lt;/table>
+ 
+&lt;style>
+.vacancy-table-wrapper {
+ width: 100%;
+ overflow-x: auto;
+ margin: 15px 0;
+}
+.vacancy-table {
+ width: 100%;
+ min-width: 600px;
+ border-collapse: collapse;
+ font-size: 14px;
+ text-align: center;
+}
+.vacancy-table th {
+ background: #1769aa;
+ color: #fff;
+ padding: 11px 7px;
+ border: 1px solid #ccc;
+}
+.vacancy-table td {
+ padding: 8px 7px;
+ border: 1px solid #ccc;
+}
+.vacancy-table tbody tr:nth-child(even) {
+ background: #f4f7fb;
+}
+.vacancy-table .division {
+ background: #eaf2fb;
+ font-weight: 600;
+ color: #1769aa;
+}
+.vacancy-table .total-row {
+ background: #e1f3e5;
+ font-weight: bold;
+ color: #146c2e;
+}
+&lt;/style>
+
+&lt;div class="vacancy-table-wrapper">
+&lt;table class="yp-table">
+&lt;thead>
+&lt;tr>
+&lt;th rowspan="2">क्र.सं.&lt;/th>
+&lt;th rowspan="2">संभाग&lt;/th>
+&lt;th rowspan="2">जिला&lt;/th>
+&lt;th colspan="2">रिक्त पदों की संख्या&lt;/th>
+&lt;/tr>
+&lt;tr>
+&lt;th>आंगनवाड़ी कार्यकर्ता&lt;/th>
+&lt;th>आंगनवाड़ी सहायिका&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+
+&lt;tr>&lt;td>1&lt;/td>&lt;td rowspan="8" class="division">इंदौर&lt;/td>&lt;td>अलीराजपुर&lt;/td>&lt;td>16&lt;/td>&lt;td>33&lt;/td>&lt;/tr>
+&lt;tr>&lt;td>2&lt;/td>&lt;td>इंदौर&lt;/td>&lt;td>13&lt;/td>&lt;td>52&lt;/td>&lt;/tr>
+&lt;tr>&lt;td>3&lt;/td>&lt;td>खंडवा&lt;/td>&lt;td>21&lt;/td>&lt;td>36&lt;/td>&lt;/tr>
+&lt;tr>&lt;td>4&lt;/td>&lt;td>खरगोन&lt;/td>&lt;td>25&lt;/td>&lt;td>50&lt;/td>&lt;/tr>
+&lt;tr>&lt;td>5&lt;/td>&lt;td>झाबुआ&lt;/td>&lt;td>15&lt;/td>&lt;td>54&lt;/td>&lt;/tr>
+&lt;tr>&lt;td>6&lt;/td>&lt;td>धार&lt;/td>&lt;td>30&lt;/td>&lt;td>116&lt;/td>&lt;/tr>
+&lt;tr>&lt;td>7&lt;/td>&lt;td>बड़वानी&lt;/td>&lt;td>16&lt;/td>&lt;td>52&lt;/td>&lt;/tr>
+&lt;tr>&lt;td>8&lt;/td>&lt;td>बुरहानपुर&lt;/td>&lt;td>09&lt;/td>&lt;td>21&lt;/td>&lt;/tr>
+
+&lt;tr>&lt;td>9&lt;/td>&lt;td rowspan="7" class="division">उज्जैन&lt;/td>&lt;td>आगर मालवा&lt;/td>&lt;td>06&lt;/td>&lt;td>17&lt;/td>&lt;/tr>
+&lt;tr>&lt;td>10&lt;/td>&lt;td>उज्जैन&lt;/td>&lt;td>28&lt;/td>&lt;td>56&lt;/td>&lt;/tr>
+&lt;tr>&lt;td>11&lt;/td>&lt;td>देवास&lt;/td>&lt;td>12&lt;/td>&lt;td>49&lt;/td>&lt;/tr>
+&lt;tr>&lt;td>12&lt;/td>&lt;td>नीमच&lt;/td>&lt;td>05&lt;/td>&lt;td>16&lt;/td>&lt;/tr>
+&lt;tr>&lt;td>13&lt;/td>&lt;td>मंदसौर&lt;/td>&lt;td>10&lt;/td>&lt;td>32&lt;/td>&lt;/tr>
+&lt;tr>&lt;td>14&lt;/td>&lt;td>रतलाम&lt;/td>&lt;td>29&lt;/td>&lt;td>66&lt;/td>&lt;/tr>
+&lt;tr>&lt;td>15&lt;/td>&lt;td>शाजापुर&lt;/td>&lt;td>10&lt;/td>&lt;td>28&lt;/td>&lt;/tr>
+
+&lt;tr>&lt;td>16&lt;/td>&lt;td rowspan="6" class="division">ग्वालियर&lt;/td>&lt;td>अशोकनगर&lt;/td>&lt;td>09&lt;/td>&lt;td>29&lt;/td>&lt;/tr>
+&lt;tr>&lt;td>17&lt;/td>&lt;td>गुना&lt;/td>&lt;td>17&lt;/td>&lt;td>33&lt;/td>&lt;/tr>
+&lt;tr>&lt;td>18&lt;/td>&lt;td>ग्वालियर&lt;/td>&lt;td>16&lt;/td>&lt;td>31&lt;/td>&lt;/tr>
+&lt;tr>&lt;td>19&lt;/td>&lt;td>दतिया&lt;/td>&lt;td>11&lt;/td>&lt;td>15&lt;/td>&lt;/tr>
+&lt;tr>&lt;td>20&lt;/td>&lt;td>शिवपुरी&lt;/td>&lt;td>34&lt;/td>&lt;td>63&lt;/td>&lt;/tr>
+&lt;tr>&lt;td>21&lt;/td>&lt;td>भिण्ड&lt;/td>&lt;td>24&lt;/td>&lt;td>43&lt;/td>&lt;/tr>
+
+&lt;tr>&lt;td>22&lt;/td>&lt;td rowspan="3" class="division">चंबल&lt;/td>&lt;td>मुरैना&lt;/td>&lt;td>13&lt;/td>&lt;td>41&lt;/td>&lt;/tr>
+&lt;tr>&lt;td>23&lt;/td>&lt;td>श्योपुर&lt;/td>&lt;td>19&lt;/td>&lt;td>40&lt;/td>&lt;/tr>
+&lt;tr>&lt;td>24&lt;/td>&lt;td>कटनी&lt;/td>&lt;td>16&lt;/td>&lt;td>49&lt;/td>&lt;/tr>
+
+&lt;tr>&lt;td>25&lt;/td>&lt;td rowspan="9" class="division">जबलपुर&lt;/td>&lt;td>छिंदवाड़ा&lt;/td>&lt;td>31&lt;/td>&lt;td>68&lt;/td>&lt;/tr>
+&lt;tr>&lt;td>26&lt;/td>&lt;td>जबलपुर&lt;/td>&lt;td>18&lt;/td>&lt;td>58&lt;/td>&lt;/tr>
+&lt;tr>&lt;td>27&lt;/td>&lt;td>डिंडोरी&lt;/td>&lt;td>21&lt;/td>&lt;td>46&lt;/td>&lt;/tr>
+&lt;tr>&lt;td>28&lt;/td>&lt;td>नरसिंहपुर&lt;/td>&lt;td>20&lt;/td>&lt;td>33&lt;/td>&lt;/tr>
+&lt;tr>&lt;td>29&lt;/td>&lt;td>पांढुर्णा&lt;/td>&lt;td>07&lt;/td>&lt;td>15&lt;/td>&lt;/tr>
+&lt;tr>&lt;td>30&lt;/td>&lt;td>बालाघाट&lt;/td>&lt;td>26&lt;/td>&lt;td>76&lt;/td>&lt;/tr>
+&lt;tr>&lt;td>31&lt;/td>&lt;td>मंडला&lt;/td>&lt;td>26&lt;/td>&lt;td>45&lt;/td>&lt;/tr>
+&lt;tr>&lt;td>32&lt;/td>&lt;td>सिवनी&lt;/td>&lt;td>27&lt;/td>&lt;td>46&lt;/td>&lt;/tr>
+&lt;tr>&lt;td>33&lt;/td>&lt;td>नर्मदापुरम&lt;/td>&lt;td>22&lt;/td>&lt;td>36&lt;/td>&lt;/tr>
+
+&lt;tr>&lt;td>34&lt;/td>&lt;td rowspan="2" class="division">नर्मदापुरम&lt;/td>&lt;td>बैतूल&lt;/td>&lt;td>26&lt;/td>&lt;td>53&lt;/td>&lt;/tr>
+&lt;tr>&lt;td>35&lt;/td>&lt;td>हरदा&lt;/td>&lt;td>13&lt;/td>&lt;td>29&lt;/td>&lt;/tr>
+
+&lt;tr>&lt;td>36&lt;/td>&lt;td rowspan="5" class="division">भोपाल&lt;/td>&lt;td>भोपाल&lt;/td>&lt;td>16&lt;/td>&lt;td>75&lt;/td>&lt;/tr>
+&lt;tr>&lt;td>37&lt;/td>&lt;td>राजगढ़&lt;/td>&lt;td>13&lt;/td>&lt;td>47&lt;/td>&lt;/tr>
+&lt;tr>&lt;td>38&lt;/td>&lt;td>रायसेन&lt;/td>&lt;td>16&lt;/td>&lt;td>51&lt;/td>&lt;/tr>
+&lt;tr>&lt;td>39&lt;/td>&lt;td>विदिशा&lt;/td>&lt;td>09&lt;/td>&lt;td>73&lt;/td>&lt;/tr>
+&lt;tr>&lt;td>40&lt;/td>&lt;td>सीहोर&lt;/td>&lt;td>13&lt;/td>&lt;td>49&lt;/td>&lt;/tr>
+
+&lt;tr>&lt;td>41&lt;/td>&lt;td rowspan="6" class="division">रीवा&lt;/td>&lt;td>मैहर&lt;/td>&lt;td>04&lt;/td>&lt;td>10&lt;/td>&lt;/tr>
+&lt;tr>&lt;td>42&lt;/td>&lt;td>मऊगंज&lt;/td>&lt;td>04&lt;/td>&lt;td>10&lt;/td>&lt;/tr>
+&lt;tr>&lt;td>43&lt;/td>&lt;td>रीवा&lt;/td>&lt;td>13&lt;/td>&lt;td>38&lt;/td>&lt;/tr>
+&lt;tr>&lt;td>44&lt;/td>&lt;td>सतना&lt;/td>&lt;td>15&lt;/td>&lt;td>29&lt;/td>&lt;/tr>
+&lt;tr>&lt;td>45&lt;/td>&lt;td>सिंगरौली&lt;/td>&lt;td>07&lt;/td>&lt;td>32&lt;/td>&lt;/tr>
+&lt;tr>&lt;td>46&lt;/td>&lt;td>सीधी&lt;/td>&lt;td>18&lt;/td>&lt;td>33&lt;/td>&lt;/tr>
+
+&lt;tr>&lt;td>47&lt;/td>&lt;td rowspan="3" class="division">शहडोल&lt;/td>&lt;td>अनूपपुर&lt;/td>&lt;td>08&lt;/td>&lt;td>22&lt;/td>&lt;/tr>
+&lt;tr>&lt;td>48&lt;/td>&lt;td>उमरिया&lt;/td>&lt;td>05&lt;/td>&lt;td>34&lt;/td>&lt;/tr>
+&lt;tr>&lt;td>49&lt;/td>&lt;td>शहडोल&lt;/td>&lt;td>07&lt;/td>&lt;td>34&lt;/td>&lt;/tr>
+
+&lt;tr>&lt;td>50&lt;/td>&lt;td rowspan="6" class="division">सागर&lt;/td>&lt;td>छतरपुर&lt;/td>&lt;td>12&lt;/td>&lt;td>33&lt;/td>&lt;/tr>
+&lt;tr>&lt;td>51&lt;/td>&lt;td>टीकमगढ़&lt;/td>&lt;td>07&lt;/td>&lt;td>23&lt;/td>&lt;/tr>
+&lt;tr>&lt;td>52&lt;/td>&lt;td>दमोह&lt;/td>&lt;td>13&lt;/td>&lt;td>39&lt;/td>&lt;/tr>
+&lt;tr>&lt;td>53&lt;/td>&lt;td>निवाड़ी&lt;/td>&lt;td>06&lt;/td>&lt;td>08&lt;/td>&lt;/tr>
+&lt;tr>&lt;td>54&lt;/td>&lt;td>पन्ना&lt;/td>&lt;td>11&lt;/td>&lt;td>14&lt;/td>&lt;/tr>
+&lt;tr>&lt;td>55&lt;/td>&lt;td>सागर&lt;/td>&lt;td>30&lt;/td>&lt;td>76&lt;/td>&lt;/tr>
+
+&lt;tr class="total-row">
+&lt;td colspan="3">कुल&lt;/td>
+&lt;td>868&lt;/td>
+&lt;td>2,257&lt;/td>
+&lt;/tr>
+
+&lt;/tbody>
+&lt;/table>
 &lt;/div>
+
 &lt;/div>
 
 &lt;div class="yp-table-wrapper"> 
