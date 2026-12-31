@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.yojnaportal.app",
+      "sha256_cert_fingerprints": [
+        "63:EB:0B:C0:17:01:F9:FB:EE:F5:07:88:70:33:D7:8D:4D:A6:59:50:00:88:0E:6F:F8:27:38:E6:91:26:5E:DD"
+      ]
+    }
+  }
+]
